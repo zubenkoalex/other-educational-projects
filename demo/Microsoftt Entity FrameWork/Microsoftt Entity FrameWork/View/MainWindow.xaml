@@ -1,0 +1,32 @@
+﻿<Window x:Class="Microsoftt_Entity_FrameWork.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Microsoftt_Entity_FrameWork.View"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <StackPanel Margin="0,0,0,-2">
+        <ListView Name="ListViewBid" ItemsSource="{Binding Bids}" SelectedItem="{Binding SelectesViewItem}">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Id" Width="Auto" DisplayMemberBinding="{Binding Id}"/>
+                    <GridViewColumn Header="Артикул заявки" Width="Auto" DisplayMemberBinding="{Binding Article}"/>
+                    <GridViewColumn Header="Короткое описание" Width="Auto" DisplayMemberBinding="{Binding ShortDescription}"/>
+                    <GridViewColumn Header="Тип" Width="Auto" DisplayMemberBinding="{Binding Type}"/>
+                    <GridViewColumn Header="Описание проблемы" Width="Auto" DisplayMemberBinding="{Binding Description}"/>
+                    <GridViewColumn Header="Дата создания" Width="Auto" DisplayMemberBinding="{Binding DateAdded, StringFormat=d}"/>
+                    <GridViewColumn Header="Статус" Width="Auto" DisplayMemberBinding="{Binding Status}"/>
+                    <GridViewColumn Header="Пользователь" Width="Auto" DisplayMemberBinding="{Binding User.FIO}"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+        <StackPanel Orientation="Vertical" Margin="100" HorizontalAlignment="Center">
+            <Button Content="Добавить заявку" Margin="15" MinWidth="100" Click="AddBid_Button_Click"/>
+            <Button Content="Изменить заявку" Margin="15" MinWidth="100" Click="EditBid_Button_Click"/>
+            <Button Content="Удалить заявку" Margin="15" MinWidth="100" Click="RemoveBid_Button_Click"/>
+            <Button Content="Добавить пользователя к заявке" Margin="15" MinWidth="100" Click="AddUserToBid_Button_Click"/>
+            <Button Content="Открепить пользователя от заявке" Margin="15" MinWidth="100" Click="RemoveUserFromBid_Button_Click"/>
+        </StackPanel>
+    </StackPanel>
+</Window>

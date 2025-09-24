@@ -1,0 +1,20 @@
+﻿KR2
+1.0.0.0
+
+winexe
+C#
+.cs
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\KR2\KR2\obj\Debug\net9.0-windows\
+KR2
+none
+false
+TRACE;DEBUG;NET;NET9_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\KR2\KR2\App.xaml
+6-1930737981
+
+151634871975
+2291861105339
+View\AddBidWindow.xaml;View\AddUserToBid.xaml;View\Authorization\AuthorizationWindow.xaml;View\Authorization\RegistrationWindow.xaml;View\EditBidWindow.xaml;View\MainWindow.xaml;
+
+False
+

@@ -1,0 +1,42 @@
+﻿<Window x:Class="paul_4_enn.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:paul_4_enn"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <StackPanel>
+        <StackPanel Orientation="Horizontal">
+            <Label Content="Поиск: "/>
+            <TextBox Width="120" Name="BoxFind" KeyUp="BoxFindElement_KeyUp"></TextBox>
+        </StackPanel>
+        <ListView Name="ListView" ItemsSource="{Binding Bids}">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="ID" 
+                                DisplayMemberBinding="{Binding Id}"/>
+                    <GridViewColumn Header="Дата добавления" 
+                                DisplayMemberBinding="{Binding DateAdds}"/>
+                    <GridViewColumn Header="Тип авто" 
+                                DisplayMemberBinding="{Binding TypeAuto}"/>
+                    <GridViewColumn Header="Модель Авто" 
+                                DisplayMemberBinding="{Binding ModelAuto}"/>
+                    <GridViewColumn Header="Описание" 
+                                DisplayMemberBinding="{Binding Descriptions}"/>
+                    <GridViewColumn Header="Статус" 
+                                DisplayMemberBinding="{Binding Status}"/>
+                    <GridViewColumn Header="Id клиента" 
+                                DisplayMemberBinding="{Binding ClientId}"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+        <StackPanel Orientation="Horizontal">
+            <Button x:Name="EditClient" Content="Изменить Клиента" Width="120" Margin="15 15 15 15" Click="EditClient_Click" ></Button>
+            <Button x:Name="EditBid" Content="Изменить заявку" Width="120" Margin="15" Click="EditBid_Click"></Button>
+            <Button x:Name="EditStatus" Content="Изменить статус" Width="120" Margin="15" Click="EditStatus_Click"></Button>
+            <Button x:Name="RemoveBid" Content="Удалить заявку" Width="120" Margin="15" Click="RemoveBid_Click"></Button>
+        </StackPanel>
+        
+    </StackPanel>
+</Window>

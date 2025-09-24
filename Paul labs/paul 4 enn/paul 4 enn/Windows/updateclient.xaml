@@ -1,0 +1,16 @@
+﻿<Window x:Class="paul_4_enn.Windows.updateclient"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:paul_4_enn.Windows"
+        mc:Ignorable="d"
+        Title="updateclient" Height="150" Width="300">
+    <StackPanel>
+        <ComboBox Margin="15 15 15 15" Name="BoxClient" />
+        <StackPanel Margin="15 15" VerticalAlignment="Top" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button Margin="0 0 15 0" Content="Сохранить" Click="Update_Client_Click"/>
+            <Button Content="Отмена" Click="Cancel_Click"/>
+        </StackPanel>
+    </StackPanel>
+</Window>

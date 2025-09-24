@@ -1,0 +1,312 @@
+1
+#define _CRT_SECURE_NO_WARNINGS
+#include <iostream>
+#include <fstream>
+#include <string>
+#include <unordered_map>
+#include <cstring>
+
+using namespace std;
+
+const int MAX_SIZE = 200001;
+
+class Heap 
+{
+public:
+    int* arr, size = 0;
+    Heap() { arr = new int[MAX_SIZE]; 
+    }
+    ~Heap() { delete[] arr; 
+    }
+
+    void heapify(int ind) 
+    {
+        int l, r, max;
+        while (1) 
+        {
+            l = ind + ind + 1;
+            r = l + 1;
+            max = ind;
+
+            if (l < size && arr[l] < arr[max]) max = l;
+            if (r < size && arr[r] < arr[max]) max = r;
+            if (max == ind) break;
+
+            swap(arr[max], arr[ind]);
+            ind = max;
+        }
+    }
+    void push(int val)
+    {
+        int i = (++size) - 1;
+        arr[i] = val;
+        int par = (i - 1) / 2;
+        while (i && arr[par] > arr[i])
+        {
+            swap(arr[i], arr[par]);
+            i = par;
+            par = (i - 1) / 2;
+        }
+    }
+    int pop() 
+    {
+        int r = arr[0];
+        arr[0] = arr[--size];
+        heapify(0);
+        return r;
+    }
+    int get() { return arr[0]; 
+    }
+    bool isEmpty() { return size == 0; }
+
+    static Heap fromArr(int arr[], int len) 
+    {
+        auto h = Heap();
+        h.arr = arr;
+        h.size = len;
+        for (int i = h.size / 2; i >= 0; i--)
+            h.heapify(i);
+        return h;
+    }
+    void printRow() 
+    {
+        cout << "ROW ";
+        for (int i = 0; i < size; i++) cout << arr[i] << ' ';
+        cout << endl;
+    }
+};
+void main() {
+    Heap h;
+    int n, t;
+    char ts[5];
+    cin >> n;
+    while (n--) 
+    {
+        cin >> ts;
+        if (ts[1] == 'u') 
+        {
+            cin >> t;
+            h.push(t);
+        }
+        else 
+        {
+            if (h.isEmpty()) cout << "Heap is empty\n";
+            else cout << h.pop() << endl;
+        }
+    
+    }
+}
+2
+#define _CRT_SECURE_NO_WARNINGS
+#include <iostream>
+#include <fstream>
+#include <string>
+#include <unordered_map>
+#include <cstring>
+#include <time.h>
+using namespace std;
+
+const int MAX_SIZE = 500001;
+
+class Heap {
+public:
+  int* arr, size = 0;
+  Heap() { arr = new int[MAX_SIZE]; }
+  ~Heap() { delete[] arr; }
+
+  void heapify(int ind) {
+    int l, r, max;
+    while (1) {
+      l = ind + ind + 1;
+      r = l + 1;
+      max = ind;
+
+      if (l<size && arr[l] < arr[max]) max = l;
+      if (r<size && arr[r] < arr[max]) max = r;
+      if (max == ind) break;
+      swap(arr[max], arr[ind]);
+      ind = max;
+    }
+  }
+  void push(int val) {
+    int i = (++size) - 1;
+    arr[i] = val;
+    int par = (i - 1) / 2;
+    while (i && arr[par] > arr[i]) {
+      swap(arr[i], arr[par]);
+      i = par;
+      par = (i - 1) / 2;
+    }
+  }
+  int pop() {
+    int r = arr[0];
+    arr[0] = arr[--size];
+    heapify(0);
+    return r;
+  }
+  int get() { return arr[0]; }
+  bool isEmpty() { return size == 0; }
+
+  void build(int a[], int len) {
+    arr = a;
+    size = len;
+    for (int i = size / 2;i >= 0;i--)
+      heapify(i);
+  }
+  int* sort() {
+    for (int i = size - 1;i >= 0;i--) {
+      arr[i] = pop();
+      heapify(0);
+    }
+    return arr;
+  }
+
+  void printRow() {
+    cout << "ROW ";
+    for (int i = 0;i < size;i++) cout << arr[i]<< ' ';
+    cout << endl;
+  }
+};
+void main() {
+  int n, *arr;
+  Heap h;
+  ifstream fin("input.bin", ios::binary);
+  fin.read((char*)&n, 4);
+  arr = new int[n];
+  for (int i = 0;i < n;i++)
+    fin.read((char*)(arr + i), 4);
+  h.build(arr, n);
+  arr = h.sort();
+  ofstream fout("output.bin", ios::binary);
+  while (n--)
+    fout.write((char*)(arr + n), 4);
+
+}
+3
+#define _CRT_SECURE_NO_WARNINGS
+#include <iostream>
+#include <fstream>
+#include <string>
+#include <unordered_map>
+#include <cstring>
+#include <time.h>
+#include <iostream>
+
+using namespace std;
+
+class Deque 
+{
+private:
+    int max;
+    int head;
+    int tail;
+    int* arr;
+public:
+    Deque(int size) 
+    {
+        head = -1;
+        tail = 0;
+        max = size;
+        arr = new int[size];
+    }
+
+    bool isEmpty() const { return (head == -1); }
+
+    bool isFull() const { return ((head == 0 && tail == max - 1) || head == tail + 1); }
+
+    void addHead(const int item) 
+    {
+        if (isFull()) return;
+        if (head == -1) head = tail = 0;
+        else if (head == 0) head = max - 1;
+        else head--;
+
+        arr[head] = item;
+    }
+
+    void addTail(const int item) 
+    {
+        if (isFull()) return;
+        if (head == -1) head = tail = 0;
+        else if (tail == max - 1) { tail = 0; }
+        else tail++;
+        arr[tail] = item;
+    }
+
+    int popHead() 
+    {
+        if (isEmpty()) return 0;
+        int item = arr[head];
+
+        if (head == tail) head = tail = -1;
+        else if (head == max - 1) head = 0;
+        else head++;
+
+        return item;
+    }
+
+    int popTail() 
+    {
+        if (isEmpty()) return 0;
+        int item = arr[tail];
+
+        if (head == tail) head = tail = -1;
+        else if (tail == 0)  tail = max - 1;
+        else tail--;
+
+        return item;
+    }
+
+    int getHead() const 
+    {
+        if (isEmpty()) return 0;
+        return arr[head];
+    }
+
+
+    int getTail() const 
+    {
+        if (isEmpty() || tail < 0) return 0;
+        return arr[tail];
+    }
+    int& operator [] (int ind) 
+    {
+        return arr[(head + ind) % max];
+    }
+
+    int size() const 
+    {
+        if (isEmpty()) return 0;
+        if (head <= tail) return tail - head + 1;
+        return max - head + tail + 1;
+    }
+
+};
+int main()
+{
+    int n;
+    cin >> n;
+
+    Deque arr(n), ids(n);
+    for (int i = 0; i < n; i++) cin >> arr[i];
+    int l = 0, r = 0;
+
+    getchar();
+    n = n + n - 1;
+
+    while (n--)
+    {
+        if (getchar() == 'L') l++;
+        else r++;
+
+        while (!ids.isEmpty() && ids.getHead() < l) ids.popHead();
+
+        while (!ids.isEmpty() && arr[ids.getTail()] < arr[r - 1])  ids.popTail();
+
+        ids.addTail(r - 1);
+
+        cout << arr[ids.getHead()] << endl;
+    }
+
+    return 0;
+}

@@ -1,0 +1,203 @@
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Laba4.exe
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Laba4.deps.json
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Laba4.runtimeconfig.json
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Laba4.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Laba4.pdb
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Azure.Core.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Azure.Identity.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\System.ClientModel.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\System.Memory.Data.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\System.Text.Json.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.csproj.AssemblyReference.cache
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\obj\Debug\net8.0-windows\MainWindow.g.cs
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\obj\Debug\net8.0-windows\App.g.cs
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4_MarkupCompile.cache
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4_MarkupCompile.lref
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\obj\Debug\net8.0-windows\MainWindow.baml
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.g.resources
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.GeneratedMSBuildEditorConfig.editorconfig
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.AssemblyInfoInputs.cache
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.AssemblyInfo.cs
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.csproj.CoreCompileInputs.cache
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.csproj.Up2Date
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\obj\Debug\net8.0-windows\refint\Laba4.dll
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.pdb
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.genruntimeconfig.cache
+\\iscsi\profstud\ZlobinDS\Documents\Балева\Laba4\Laba4\obj\Debug\net8.0-windows\ref\Laba4.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Laba4.exe
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Laba4.deps.json
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Laba4.runtimeconfig.json
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Laba4.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Laba4.pdb
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.csproj.AssemblyReference.cache
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\obj\Debug\net8.0-windows\View\Authorization\AuthorizationWindow.g.cs
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\obj\Debug\net8.0-windows\View\Authorization\RegistrationWindow.g.cs
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\obj\Debug\net8.0-windows\View\MainWindow.g.cs
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4_MarkupCompile.cache
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4_MarkupCompile.lref
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\obj\Debug\net8.0-windows\View\Authorization\AuthorizationWindow.baml
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\obj\Debug\net8.0-windows\View\Authorization\RegistrationWindow.baml
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\obj\Debug\net8.0-windows\View\MainWindow.baml
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.g.resources
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.AssemblyInfoInputs.cache
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.AssemblyInfo.cs
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.csproj.CoreCompileInputs.cache
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.csproj.Up2Date
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\obj\Debug\net8.0-windows\refint\Laba4.dll
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.pdb
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.genruntimeconfig.cache
+C:\Users\max1s\Documents\Baleva\Laba4\Laba4\obj\Debug\net8.0-windows\ref\Laba4.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Laba4.exe
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Laba4.deps.json
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Laba4.runtimeconfig.json
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Laba4.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Laba4.pdb
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\System.Formats.Asn1.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\System.Runtime.Caching.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\System.Text.Encodings.Web.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\System.Text.Json.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\bin\Debug\net8.0-windows\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.csproj.AssemblyReference.cache
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\obj\Debug\net8.0-windows\View\Authorization\AuthorizationWindow.g.cs
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\obj\Debug\net8.0-windows\View\Authorization\RegistrationWindow.g.cs
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\obj\Debug\net8.0-windows\View\MainWindow.g.cs
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4_MarkupCompile.cache
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4_MarkupCompile.lref
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\obj\Debug\net8.0-windows\View\Authorization\AuthorizationWindow.baml
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\obj\Debug\net8.0-windows\View\Authorization\RegistrationWindow.baml
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\obj\Debug\net8.0-windows\View\MainWindow.baml
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.g.resources
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.AssemblyInfoInputs.cache
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.AssemblyInfo.cs
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.csproj.CoreCompileInputs.cache
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.csproj.Up2Date
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\obj\Debug\net8.0-windows\refint\Laba4.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.pdb
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\obj\Debug\net8.0-windows\Laba4.genruntimeconfig.cache
+C:\Users\Алекс\OneDrive\Рабочий стол\Laba4\Laba4\obj\Debug\net8.0-windows\ref\Laba4.dll

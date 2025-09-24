@@ -1,0 +1,52 @@
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\Windows\MainWindow.g.cs
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\Windows\ModelWindow1.g.cs
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\WpfApp1_MarkupCompile.cache
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\WpfApp1_MarkupCompile.lref
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\Windows\ModelWindow2.g.cs
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.exe
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.deps.json
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.runtimeconfig.json
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.pdb
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\Windows\MainWindow.baml
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\Windows\ModelWindow1.baml
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\Windows\ModelWindow2.baml
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.g.resources
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.AssemblyInfoInputs.cache
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.AssemblyInfo.cs
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.csproj.CoreCompileInputs.cache
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\refint\WpfApp1.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.pdb
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.genruntimeconfig.cache
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\ref\WpfApp1.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\Windows\AddWindow.g.cs
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\WpfApp1\WpfApp1\obj\Debug\net8.0-windows\Windows\AddWindow.baml
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.exe
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.deps.json
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.runtimeconfig.json
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\bin\Debug\net8.0-windows\WpfApp1.pdb
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\obj\Debug\net8.0-windows\Windows\AddWindow.g.cs
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\obj\Debug\net8.0-windows\Windows\MainWindow.g.cs
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\obj\Debug\net8.0-windows\Windows\ModelWindow1.g.cs
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\obj\Debug\net8.0-windows\Windows\ModelWindow2.g.cs
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\obj\Debug\net8.0-windows\WpfApp1_MarkupCompile.cache
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\obj\Debug\net8.0-windows\WpfApp1_MarkupCompile.lref
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\obj\Debug\net8.0-windows\Windows\AddWindow.baml
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\obj\Debug\net8.0-windows\Windows\MainWindow.baml
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\obj\Debug\net8.0-windows\Windows\ModelWindow1.baml
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\obj\Debug\net8.0-windows\Windows\ModelWindow2.baml
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.g.resources
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.AssemblyInfoInputs.cache
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.AssemblyInfo.cs
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.csproj.CoreCompileInputs.cache
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\obj\Debug\net8.0-windows\refint\WpfApp1.dll
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.pdb
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\obj\Debug\net8.0-windows\WpfApp1.genruntimeconfig.cache
+C:\Users\Алекс\OneDrive\Рабочий стол\учеба\paul 4\WpfApp1\obj\Debug\net8.0-windows\ref\WpfApp1.dll

@@ -1,0 +1,43 @@
+﻿<Window x:Class="paul_4_enn.Windows.UpdateBid"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:paul_4_enn.Windows"
+        mc:Ignorable="d"
+        Title="UpdateBid" Height="350" Width="344">
+    <StackPanel Height="349" VerticalAlignment="Top">
+        <StackPanel Margin="5 5 5 5" Orientation="Horizontal">
+            <TextBox Name="BoxID" Width="150"/>
+            <Label Content="ID заявки"/>
+        </StackPanel>
+        <StackPanel Margin="5 5 5 5" Orientation="Horizontal">
+            <TextBox Name="Boxdate" Width="150"/>
+            <Label Content="Дата добавления"/>
+        </StackPanel>
+        <StackPanel Margin="5 5 5 5" Orientation="Horizontal">
+            <TextBox Name="BoxModel" Width="150"/>
+            <Label Content="Модель"/>
+        </StackPanel>
+        <StackPanel Margin="5 5 5 5" Orientation="Horizontal">
+            <TextBox Name="BoxType" Width="150"/>
+            <Label Content="Тип авто"/>
+        </StackPanel>
+        <StackPanel Margin="5 5 5 5" Orientation="Horizontal">
+            <ListView Name="ListView1" Width="150"/>
+            <StackPanel>
+                <Label Content="Описание заявкки"/>
+                <TextBox Name="BoxDesc" Margin="5 5 5 5" Width="120"/>
+                <StackPanel Orientation="Horizontal">
+                    <Button Margin="5 5 5 5" Content="Добавить" Click="addButton_Click"/>
+                    <Button Margin="5 5 5 5" Content="Удалить" Click="Remove_Click"/>
+                </StackPanel>
+            </StackPanel>
+        </StackPanel>
+        <StackPanel Margin="15 15" VerticalAlignment="Top" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button Margin="0 0 15 0" Content="Изменить" Click="Update_Status_Click"/>
+            <Button Content="Отмена" Click="Cancel_Click"/>
+        </StackPanel>
+
+    </StackPanel>
+</Window>

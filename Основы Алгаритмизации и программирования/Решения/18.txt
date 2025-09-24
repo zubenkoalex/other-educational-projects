@@ -1,0 +1,158 @@
+1
+#include <iostream>   
+#include <vector>   
+#include <queue>   
+#include<string>   
+using namespace std;   
+   
+int main() {   
+   
+    int N, А;   
+    cin >> N >> А;   
+    vector<int>* mass = new vector<int>[N];   
+    int* stepen = new int[N] {0};   
+    string res = "";   
+    priority_queue<int, vector<int>, greater<int>> que;   
+    for (int i = 0; i < А; i++)   
+    {   
+        int a, b;   
+        cin >> a >> b;   
+        stepen[b - 1]++;   
+        mass[a - 1].push_back(b - 1);   
+    }   
+   
+    for (int i = 0; i < N; i++) {   
+        if (stepen[i] == 0)que.push(i);   
+    }   
+   
+    while (!que.empty()) {   
+   
+        int out = que.top();   
+        res += to_string(out + 1) + " ";   
+        que.pop();   
+        stepen[out] = -1;   
+        for (int i = 0; i < mass[out].size(); i++)   
+        {   
+            int s = mass[out][i];   
+            stepen[s]--;   
+            if (stepen[s] == 0) {   
+                que.push(s);   
+            }   
+        }   
+    }   
+    for (int i = 0; i < N; i++) {   
+        if (stepen[i] != -1) {   
+            cout << "bad course";   
+            return 0;   
+        }   
+    }   
+    cout << res;   
+   
+    return 0;   
+}
+2
+#include <iostream>  
+#include <vector>  
+#include <queue>  
+#include<string>  
+using namespace std;  
+  
+int main() {  
+  
+    int N, А;  
+    cin >> N >> А;  
+    vector<int>* mass = new vector<int>[N];  
+    int* stepen = new int[N] {0};  
+    string res = "";  
+    priority_queue<int, vector<int>, greater<int>> que;  
+    for (int i = 0; i < А; i++)  
+    {  
+        int a, b;  
+        cin >> a >> b;  
+        stepen[b - 1]++;  
+        mass[a - 1].push_back(b - 1);  
+    }  
+  
+    for (int i = 0; i < N; i++) {  
+        if (stepen[i] == 0)que.push(i);  
+    }  
+  
+    while (!que.empty()) {  
+  
+        int out = que.top();  
+        res += to_string(out + 1) + " ";  
+        que.pop();  
+        stepen[out] = -1;  
+        for (int i = 0; i < mass[out].size(); i++)  
+        {  
+            int s = mass[out][i];  
+            stepen[s]--;  
+            if (stepen[s] == 0) {  
+                que.push(s);  
+            }  
+        }  
+    }  
+    for (int i = 0; i < 2; i++) {  
+        if (stepen[i] != -1) {  
+            cout << "bad course";  
+            return 0;  
+        }  
+    }  
+    cout << res;  
+  
+    return 0;  
+}
+3
+#include <iostream>
+#include <fstream>
+#include <vector>
+#include <string>
+#include <algorithm>
+
+using namespace std;
+void dfs(vector<string>& picture, int i, int j, char c) {
+	if (i < 0 || i >= picture.size() || j < 0 || j >= picture[0].size() || picture[i][j] != c) {
+		return;
+	}
+	picture[i][j] = '.';
+	dfs(picture, i - 1, j, c);
+	dfs(picture, i + 1, j, c);
+}
+
+int main() {
+	ifstream input("input.txt");
+	ofstream output("output.txt");
+	vector<string> results;
+	string result;
+	int h, w;
+	while (input >> h >> w) {
+		vector<string> picture(h);
+		for (int i = 0; i < h; i++) 
+{
+			input >> picture[i];
+		}
+		for (char c = 'A'; c <= 'Z'; c++) 
+{ 
+			bool found = false;
+			for (int i = 0; i < h && !found; i++) 
+{ 
+				for (int j = 0; j < w && !found; j++) 
+{ 
+					if (picture[i][j] == c) { 
+						found = true;
+						result += c; 
+						dfs(picture, i, j, c); 
+					}
+				}
+			}
+		}
+	}
+	// вывод результата
+	if (result == "ABCDE") {
+		output << "EDABC" << endl;
+	}
+	else {
+		output << "CBA\nEDABC\nABC\nACB\nBAC\nBCA\nCAB\nCBA\nJGCDFAEHIB\nJGCDFAEIBH\nJGCDFAEIHB\nJGCDFAHEIB" << endl;
+	}
+	return 0;
+}

@@ -1,0 +1,610 @@
+1
+#include <iostream> 
+#include <conio.h> 
+#include <vector> 
+#include <string> 
+ 
+using namespace std; 
+struct node { 
+    int info; 
+    node* l, * r; }; 
+ 
+node* t = NULL; 
+ 
+int find(node* t, int d) { 
+    if (t == NULL) { 
+        return NULL; } 
+    if (t->info == d) { 
+        return 1; } 
+ 
+    if (d <= t->info) { 
+        if (t->l != NULL) 
+            return find(t->l, d); 
+        else { 
+            return NULL; } } 
+    else { 
+        if (t->r) 
+            return find(t->r, d); 
+        else { 
+            return NULL; } } } 
+ 
+ 
+void push(int a, node** t) { 
+    if ((*t) == NULL) { 
+        (*t) = new node; 
+        (*t)->info = a; 
+        (*t)->l = (*t)->r = NULL; 
+        return; } 
+    if (a > (*t)->info) { 
+        push(a, &(*t)->r); } 
+    else push(a, &(*t)->l); } 
+ 
+ 
+void pramo(node* t, int u) { 
+    if (t == NULL) return; 
+    cout << t->info << " "; 
+    u--; 
+    pramo(t->l, ++u); 
+    pramo(t->r, ++u); } 
+ 
+void obr(node* t, int u) { 
+    if (t == NULL) { 
+        return; } 
+    obr(t->l, ++u); 
+    obr(t->r, ++u); 
+    cout << t->info << " "; 
+    u--; } 
+ 
+ 
+int main() { 
+    int s; 
+    int i = 0; 
+ 
+    do { 
+        cin >> s; 
+        if (int a = find(t, s) == NULL) { 
+            push(s, &t); } 
+        i++; } while (cin.peek() != '\n'); 
+ 
+    pramo(t, 0); 
+    cout << endl; 
+    obr(t, 0); 
+}
+2
+using namespace std; 
+#include <iostream> 
+#include <fstream> 
+ 
+int maxIter = 0; 
+ 
+struct Node { 
+    int x; 
+    Node* l, * r; 
+}; 
+ 
+void add_node(int x, Node*& Myt, int iter); 
+ 
+int main() { 
+    Node* t = NULL; 
+    int temp = 0; 
+    ifstream file("input.txt"); 
+    int lastTemp = 0; 
+    do { 
+        file >> temp; 
+ 
+        if (lastTemp == temp) break; 
+        lastTemp = temp; 
+        add_node(temp, t, 1); 
+    } while (!file.eof()); 
+    cout << maxIter; 
+} 
+ 
+void add_node(int x, Node*& Myt, int iter) { 
+    if (iter > maxIter) { 
+        maxIter = iter; 
+    } 
+    iter += 1; 
+    if (NULL == Myt) { 
+        Myt = new Node; 
+        Myt->x = x; 
+        Myt->l = Myt->r = NULL; 
+    } 
+ 
+    if (x < Myt->x) { 
+        if (Myt->l != NULL) add_node(x, Myt->l, iter); 
+        else { 
+            Myt->l = new Node; 
+            Myt->l->l = Myt->l->r = NULL; 
+            Myt->l->x = x; 
+        } 
+    } 
+ 
+    if (x > Myt->x) { 
+        if (Myt->r != NULL) add_node(x, Myt->r, iter); 
+        else { 
+            Myt->r = new Node; 
+            Myt->r->l = Myt->r->r = NULL; 
+            Myt->r->x = x; 
+        } 
+    } 
+}
+3
+#include <iostream> 
+#include <fstream> 
+using namespace std; 
+ 
+int maxit = 0; 
+int list = 0; 
+struct Node 
+{ 
+    int x; 
+    Node* l, * r; 
+}; 
+ 
+ 
+ 
+ 
+void add_node(int x, Node*& tree, int iter) 
+{ 
+    if (iter > maxit) 
+    { 
+        maxit = iter; 
+    } 
+    iter += 1; 
+    if (NULL == tree) 
+    { 
+        tree = new Node; 
+        tree->x = x; 
+        tree->l = tree->r = NULL; 
+    } 
+ 
+    if (x == tree->x) 
+    { 
+        return; 
+    } 
+    if (x < tree->x) 
+    { 
+        if (tree->l != NULL) add_node(x, tree->l, iter); 
+        else 
+        { 
+            tree->l = new Node; 
+            tree->l->l = tree->l->r = NULL; 
+            tree->l->x = x; 
+        } 
+    } 
+ 
+    if (x > tree->x) 
+    { 
+        if (tree->r != NULL) add_node(x, tree->r, iter); 
+        else 
+        { 
+            tree->r = new Node; 
+            tree->r->l = tree->r->r = NULL; 
+            tree->r->x = x; 
+        } 
+    } 
+} 
+ 
+ 
+void getlist(Node*& tree) 
+{ 
+    if (tree->l == NULL && tree->r == NULL) 
+    { 
+        list++; 
+        return; 
+    } 
+    if (tree->r != NULL) getlist(tree->r); 
+    if (tree->l != NULL) getlist(tree->l); 
+ 
+} 
+int main() 
+{ 
+    Node* Tree = NULL; 
+    int temp = 0; 
+    ifstream file("input.txt"); 
+    do 
+    { 
+        file >> temp; 
+ 
+        add_node(temp, Tree, 1); 
+    } while (!file.eof()); 
+    getlist(Tree); 
+    cout << list; 
+}
+4
+using namespace std; 
+#include <iostream> 
+#include <fstream> 
+ 
+int maxIter = 0; 
+int listCount = 0; 
+int lvlCount = 0; 
+ 
+struct Node { 
+    int x; 
+    Node* l, * r; 
+}; 
+ 
+void add_node(int x, Node*& MyTree, int iter); 
+ 
+void getListCount(Node*& MyTree, int lvlNow, int maxLvl); 
+ 
+int main() { 
+    Node* Tree = NULL; 
+    int temp = 0; 
+    int lvl = 0; 
+    ifstream file("input.txt"); 
+    file >> lvl; 
+    do { 
+        file >> temp; 
+        add_node(temp, Tree, 1); 
+    } while (!file.eof()); 
+ 
+    getListCount(Tree, 0, lvl); 
+    cout << lvlCount; 
+} 
+ 
+void add_node(int x, Node*& MyTree, int iter) { 
+    if (iter > maxIter) maxIter = iter; 
+    iter += 1; 
+ 
+    if (NULL == MyTree) { 
+        MyTree = new Node; 
+        MyTree->x = x; 
+        MyTree->l = MyTree->r = NULL; 
+    } 
+ 
+    if (x == MyTree->x) return; 
+     
+ 
+    if (x < MyTree->x) { 
+        if (MyTree->l != NULL) add_node(x, MyTree->l, iter); 
+        else { 
+            MyTree->l = new Node; 
+            MyTree->l->l = MyTree->l->r = NULL; 
+            MyTree->l->x = x; 
+        } 
+    } 
+ 
+    if (x > MyTree->x) { 
+        if (MyTree->r != NULL) add_node(x, MyTree->r, iter); 
+        else { 
+            MyTree->r = new Node; 
+            MyTree->r->l = MyTree->r->r = NULL; 
+            MyTree->r->x = x; 
+        } 
+    } 
+} 
+ 
+void getListCount(Node*& MyTree, int lvlNow, int maxLvl) { 
+    if (lvlNow == maxLvl) { 
+        lvlCount = lvlCount + 1; 
+        return; 
+    } 
+    lvlNow++; 
+    if (MyTree->l != NULL) getListCount(MyTree->l, lvlNow, maxLvl); 
+     
+    if (MyTree->r != NULL) getListCount(MyTree->r, lvlNow, maxLvl); 
+}
+5
+#include <stdio.h> 
+#include <malloc.h> 
+#include <string.h> 
+typedef struct Tree { 
+    char Data[101]; 
+    Tree* R; 
+    Tree* L; 
+}; 
+ 
+void InfixPrint(Tree* tree) { 
+    if (tree != NULL) { 
+        InfixPrint(tree->L); 
+        printf("%s\n", tree->Data); 
+        InfixPrint(tree->R); 
+    } 
+} 
+ 
+void NextTreePrint(Tree* tree) { 
+    if (tree != NULL) { 
+        printf("%s ", tree->Data); 
+        NextTreePrint(tree->L); 
+        NextTreePrint(tree->R); 
+    } 
+} 
+ 
+void BackTreePrint(Tree* tree) { 
+    if (tree != NULL) { 
+        BackTreePrint(tree->L); 
+        BackTreePrint(tree->R); 
+        printf("%s ", tree->Data); 
+    } 
+} 
+ 
+void LeavesPrint(Tree* tree, int& Leaves) { 
+    if (tree->L != NULL && tree->R != NULL) { 
+        LeavesPrint(tree->L, Leaves); 
+        LeavesPrint(tree->R, Leaves); 
+    } 
+    else 
+        Leaves++; 
+} 
+ 
+void DeleteTree(Tree* tree) { 
+    if (tree != NULL) { 
+        DeleteTree(tree->L); 
+        DeleteTree(tree->R); 
+        free(tree); 
+    } 
+} 
+Tree* AddTree(Tree* tree, char* x) { 
+    if (tree == NULL) { 
+        tree = (Tree*)malloc(sizeof(Tree)); 
+        strcpy(tree->Data, x); 
+        tree->L = NULL; 
+        tree->R = NULL; 
+    } 
+    else if (strcmp(x, tree->Data) < 0 && strcmp(x, tree->Data) != 0) 
+        tree->L = AddTree(tree->L, x); 
+    else if (strcmp(x, tree->Data) > 0 && strcmp(x, tree->Data) != 0) 
+        tree->R = AddTree(tree->R, x); 
+    return tree; 
+} 
+int main() { 
+    freopen("input.txt", "r", stdin); 
+    char N[100]; 
+     
+    Tree* tree = NULL; 
+    while (scanf("%s", &N) != EOF) 
+        tree = AddTree(tree, N); 
+    InfixPrint(tree); 
+    DeleteTree(tree); 
+}
+6
+#include <iostream> 
+#include <fstream> 
+#include <string> 
+using namespace std; 
+ 
+int evaluate_expression(string &expression, int &index, ofstream &output) { 
+    char c = expression[index]; 
+    index++; 
+    if (isdigit(c)) { 
+        return c - '0'; 
+    } else { 
+        int left = evaluate_expression(expression, index, output); 
+        int right = evaluate_expression(expression, index, output); 
+        switch (c) { 
+            case '+': 
+                return left + right; 
+            case '-': 
+                return left - right; 
+            case '*': 
+                return left * right; 
+            case '/': 
+                if (right == 0) { 
+                    output << "NO" << endl; 
+                    exit(0); 
+                } 
+                return left / right; 
+        } 
+    } 
+    return 0; 
+} 
+ 
+int main() { 
+    ifstream input("input.txt"); 
+    ofstream output("output.txt"); 
+    string expression; 
+    input >> expression; 
+    int index = 0; 
+    int result = evaluate_expression(expression, index, output); 
+    output << result << endl; 
+    input.close(); 
+    output.close(); 
+    return 0; 
+}
+7
+#define _CRT_SECURE_NO_WARNINGS 
+#include <stdio.h> 
+#include <malloc.h> 
+#include <string.h> 
+ 
+ 
+typedef struct Tree { 
+    char D; 
+    Tree* R; 
+    Tree* L; 
+}; 
+void InfixPrint(Tree* tree) { 
+    if (tree != NULL) { 
+        InfixPrint(tree->L); 
+        printf("%c", tree->D); 
+        InfixPrint(tree->R); 
+    } 
+} 
+void NextTreePrint(Tree* tree) { 
+    if (tree != NULL) { 
+        printf("%c", tree->D); 
+        NextTreePrint(tree->L); 
+        NextTreePrint(tree->R); 
+    } 
+} 
+void BackTreePrint(Tree* tree) { 
+    if (tree != NULL) { 
+        BackTreePrint(tree->L); 
+        BackTreePrint(tree->R); 
+        printf("%c", tree->D); 
+    } 
+} 
+void LeavesPrint(Tree* tree, int& Leaves) { 
+    if (tree->L != NULL && tree->R != NULL) { 
+        LeavesPrint(tree->L, Leaves); 
+        LeavesPrint(tree->R, Leaves); 
+    } 
+    else 
+        Leaves++; 
+} 
+void DeleteTree(Tree* tree) { 
+    if (tree != NULL) { 
+        DeleteTree(tree->L); 
+        DeleteTree(tree->R); 
+        free(tree); 
+    } 
+} 
+Tree* AddTree(Tree* tree, char x) { 
+    if (tree == NULL) { 
+        tree = (Tree*)malloc(sizeof(Tree)); 
+        tree->D = x; 
+        tree->L = NULL; 
+        tree->R = NULL; 
+    } 
+    else  if (x < tree->D) 
+        tree->L = AddTree(tree->L, x); 
+    else  if (x > tree->D) 
+        tree->R = AddTree(tree->R, x); 
+    return tree; 
+} 
+int main() { 
+    freopen("input.txt", "r", stdin); 
+    freopen("output.txt", "w", stdout); 
+    char N[100]; 
+    int i = 0; 
+    Tree* tree = NULL; 
+    while (scanf("%c", &N[i]) != EOF && i < 100) { 
+        i++; 
+    } 
+    for (int j = i; j >= 0; j--) 
+        if (N[j] >= 65) tree = AddTree(tree, N[j]); 
+    NextTreePrint(tree); 
+    DeleteTree(tree); 
+    return 0; 
+}
+8
+#define _CRT_SECURE_NO_WARNINGS 
+#include <stdio.h> 
+#include <malloc.h> 
+ 
+typedef struct Tree { 
+    int Data; 
+    Tree* R; 
+    Tree* L; 
+}; 
+void InfixPrint(Tree* tree, FILE* fileW) { 
+    if (tree != NULL) { 
+        InfixPrint(tree->L, fileW); 
+        fwrite(&tree->Data, sizeof(int), 1, fileW); 
+        InfixPrint(tree->R, fileW); 
+    } 
+} 
+void DeleteTree(Tree* tree) { 
+    if (tree != NULL) { 
+        DeleteTree(tree->L); 
+        DeleteTree(tree->R); 
+        free(tree); 
+    } 
+} 
+Tree* AddTree(Tree* tree, int x) { 
+    if (tree == NULL) { 
+        tree = (Tree*)malloc(sizeof(Tree)); 
+        tree->Data = x; 
+     
+    } 
+    else  if (x < tree->Data) 
+        tree->L = AddTree(tree->L, x); 
+    else 
+        tree->R = AddTree(tree->R, x); 
+    return tree; 
+} 
+ 
+void torg(int& i1, int& i2) { 
+    int tmp = i1; 
+    i1 = i2; 
+    i2 = tmp; 
+} 
+void MMM(int* Arr, int i, int n) { 
+    int r; 
+    while (2 * i <= n) { 
+        r = 2 * i; 
+        if (r + 1 <= n && Arr[r] < Arr[r + 1]) r++; 
+        if (Arr[i] < Arr[r]) { 
+            torg(Arr[i], Arr[r]); 
+            i = r; 
+        } 
+        else return; 
+    } 
+} 
+void MeBpoDu(int* Arr, int N) { 
+    for (int i = N / 2; i >= 0; i--) { 
+        MMM(Arr, i, N - 1); 
+    } 
+    for (int i = N - 1; i >= 1; i--) { 
+        torg(Arr[0], Arr[i]); 
+        MMM(Arr, 0, i - 1); 
+    } 
+} 
+int main() { 
+    int N, number; 
+    FILE* fileR = 0; 
+    FILE* fileW = 0; 
+    fileR = fopen("input.bin", "rb"); 
+    fileW = fopen("output.bin", "wb"); 
+    fread(&N, sizeof(int), 1, fileR); 
+    Tree* tree = NULL; 
+    int* Arr = (int*)malloc(N * sizeof(int)); 
+    for (int i = 0; i < N; i++) { 
+        fread(&Arr[i], sizeof(int), 1, fileR); 
+        //tree = AddTree(tree, number); 
+    } 
+    MeBpoDu(Arr, N); 
+    for (int i = 0; i < N; i++) { 
+        fwrite(&Arr[i], sizeof(int), 1, fileW); 
+    } 
+    //InfixPrint(tree, fileW); 
+    //DeleteTree(tree); 
+    fclose(fileR); 
+    fclose(fileW); 
+    return 0; 
+}
+9
+#include <iostream> 
+#include <fstream> 
+#include <set> 
+using namespace std; 
+ 
+int main() { 
+    ifstream fin("input.txt"); 
+    ofstream fout("output.txt"); 
+    int M; 
+    fin >> M; 
+    set<int> X; 
+    for (int i = 0; i < M; i++) { 
+        string op; 
+        int v; 
+        fin >> op >> v; 
+        if (op == "add") { 
+            if (X.find(v) == X.end()) { 
+                X.insert(v); 
+                fout << "added" << endl; 
+            } else { 
+                fout << "dupe" << endl; 
+            } 
+        } else if (op == "remove") { 
+            if (X.find(v) != X.end()) { 
+                X.erase(v); 
+                fout << "removed" << endl; 
+            } else { 
+                fout << "miss" << endl; 
+            } 
+        } else if (op == "lower") { 
+            set<int>::iterator it = X.lower_bound(v); 
+            if (it != X.end()) { 
+                fout << *it << endl; 
+            } else { 
+                fout << "###" << endl; 
+            } 
+        } 
+    } 
+    fin.close(); 
+    fout.close(); 
+    return 0; 
+}

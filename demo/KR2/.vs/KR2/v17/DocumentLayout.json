@@ -1,0 +1,288 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\kr2\\kr2\\view\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|solutionrelative:kr2\\view\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\kr2\\kr2\\view\\authorization\\registrationwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|solutionrelative:kr2\\view\\authorization\\registrationwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\kr2\\kr2\\view\\authorization\\authorizationwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|solutionrelative:kr2\\view\\authorization\\authorizationwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\kr2\\kr2\\view\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|solutionrelative:kr2\\view\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\kr2\\kr2\\view\\addbidwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|solutionrelative:kr2\\view\\addbidwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\kr2\\kr2\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|solutionrelative:kr2\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\kr2\\kr2\\model\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|solutionrelative:kr2\\model\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\kr2\\kr2\\model\\bid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|solutionrelative:kr2\\model\\bid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\kr2\\kr2\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|solutionrelative:kr2\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\kr2\\kr2\\view\\editbidwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|solutionrelative:kr2\\view\\editbidwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\kr2\\kr2\\view\\editbidwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|solutionrelative:kr2\\view\\editbidwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\kr2\\kr2\\view\\addusertobid.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|solutionrelative:kr2\\view\\addusertobid.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\kr2\\kr2\\view\\addusertobid.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|solutionrelative:kr2\\view\\addusertobid.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\kr2\\kr2\\view\\addbidwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|solutionrelative:kr2\\view\\addbidwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\kr2\\kr2\\view\\authorization\\registrationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|solutionrelative:kr2\\view\\authorization\\registrationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\kr2\\kr2\\view\\authorization\\authorizationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|solutionrelative:kr2\\view\\authorization\\authorizationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\kr2\\kr2\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3B43986-36B1-4108-9B50-44DECA53348E}|KR2\\KR2.csproj|solutionrelative:kr2\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Bid.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\Model\\Bid.cs",
+              "RelativeDocumentMoniker": "KR2\\Model\\Bid.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\Model\\Bid.cs",
+              "RelativeToolTip": "KR2\\Model\\Bid.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T04:46:36.882Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationContext.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\Data\\ApplicationContext.cs",
+              "RelativeDocumentMoniker": "KR2\\Data\\ApplicationContext.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\Data\\ApplicationContext.cs",
+              "RelativeToolTip": "KR2\\Data\\ApplicationContext.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T04:14:43.004Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddBidWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\View\\AddBidWindow.xaml",
+              "RelativeDocumentMoniker": "KR2\\View\\AddBidWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\View\\AddBidWindow.xaml",
+              "RelativeToolTip": "KR2\\View\\AddBidWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-21T04:53:38.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\View\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KR2\\View\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\View\\MainWindow.xaml.cs",
+              "RelativeToolTip": "KR2\\View\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T04:47:35.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthorizationWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\View\\Authorization\\AuthorizationWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KR2\\View\\Authorization\\AuthorizationWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\View\\Authorization\\AuthorizationWindow.xaml.cs",
+              "RelativeToolTip": "KR2\\View\\Authorization\\AuthorizationWindow.xaml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T04:58:12.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegistrationWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\View\\Authorization\\RegistrationWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KR2\\View\\Authorization\\RegistrationWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\View\\Authorization\\RegistrationWindow.xaml.cs",
+              "RelativeToolTip": "KR2\\View\\Authorization\\RegistrationWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T05:00:18.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EditBidWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\View\\EditBidWindow.xaml",
+              "RelativeDocumentMoniker": "KR2\\View\\EditBidWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\View\\EditBidWindow.xaml",
+              "RelativeToolTip": "KR2\\View\\EditBidWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-21T05:11:43.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AddUserToBid.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\View\\AddUserToBid.xaml",
+              "RelativeDocumentMoniker": "KR2\\View\\AddUserToBid.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\View\\AddUserToBid.xaml",
+              "RelativeToolTip": "KR2\\View\\AddUserToBid.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-21T05:03:41.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\View\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "KR2\\View\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\View\\MainWindow.xaml",
+              "RelativeToolTip": "KR2\\View\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-21T04:45:06.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Status.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\Model\\Status.cs",
+              "RelativeDocumentMoniker": "KR2\\Model\\Status.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\Model\\Status.cs",
+              "RelativeToolTip": "KR2\\Model\\Status.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T04:11:38.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\App.xaml",
+              "RelativeDocumentMoniker": "KR2\\App.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\App.xaml",
+              "RelativeToolTip": "KR2\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-21T05:39:43.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EditBidWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\View\\EditBidWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KR2\\View\\EditBidWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\View\\EditBidWindow.xaml.cs",
+              "RelativeToolTip": "KR2\\View\\EditBidWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T05:13:09.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddUserToBid.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\View\\AddUserToBid.xaml.cs",
+              "RelativeDocumentMoniker": "KR2\\View\\AddUserToBid.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\View\\AddUserToBid.xaml.cs",
+              "RelativeToolTip": "KR2\\View\\AddUserToBid.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T05:04:02.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AddBidWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\View\\AddBidWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KR2\\View\\AddBidWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\View\\AddBidWindow.xaml.cs",
+              "RelativeToolTip": "KR2\\View\\AddBidWindow.xaml.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwBQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T04:53:48.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RegistrationWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\View\\Authorization\\RegistrationWindow.xaml",
+              "RelativeDocumentMoniker": "KR2\\View\\Authorization\\RegistrationWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\View\\Authorization\\RegistrationWindow.xaml",
+              "RelativeToolTip": "KR2\\View\\Authorization\\RegistrationWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-21T05:00:09.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AuthorizationWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\View\\Authorization\\AuthorizationWindow.xaml",
+              "RelativeDocumentMoniker": "KR2\\View\\Authorization\\AuthorizationWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\View\\Authorization\\AuthorizationWindow.xaml",
+              "RelativeToolTip": "KR2\\View\\Authorization\\AuthorizationWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-21T04:57:55.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\Model\\User.cs",
+              "RelativeDocumentMoniker": "KR2\\Model\\User.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\KR2\\KR2\\Model\\User.cs",
+              "RelativeToolTip": "KR2\\Model\\User.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T04:13:07.466Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

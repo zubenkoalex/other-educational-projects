@@ -1,0 +1,805 @@
+1
+#include <iostream> 
+#include <fstream> 
+using namespace std;
+
+class Node {
+public:
+    int val;
+    Node* next;
+    Node(int data) {
+        val = data;
+        next = NULL;
+    }
+};
+
+class OneLinkList {
+public:
+    Node* head, * tail;
+    OneLinkList() {
+        head = tail = NULL;
+    }
+    ~OneLinkList() {
+        while (head != NULL) pop_back();
+    }
+    void push_front(int data) {
+        auto nd = new Node(data);
+        nd->next = head;
+        head = nd;
+        if (tail == NULL) tail = nd;
+    }
+    
+    void pop_back() {
+        if (tail == NULL) return;
+        if (head == tail) {
+            delete tail;
+            head = tail = NULL;
+            return;
+        }
+        auto tmp = head;
+        for (; tmp->next == tail; tmp = tmp->next);
+        tmp->next = NULL;
+        delete tail;
+        tail = tmp;
+    }
+};
+
+int main() {
+    OneLinkList arr;
+    int c = 0, t;
+    ifstream fin("input.txt");
+    while (fin >> t)
+        arr.push_front(t);
+    auto nd = arr.head;
+    while (nd) {
+        if (nd->val < 0 && nd->val % 7 == 0) c++;
+        nd = nd->next;
+    }
+    cout << c;
+}
+2
+#include <iostream> 
+#include <fstream> 
+using namespace std;
+
+class Node {
+public:
+    int val;
+    Node* next;
+    Node(int data) {
+        val = data;
+        next = NULL;
+    }
+};
+
+class OneLinkList {
+public:
+    Node* head, * tail;
+    OneLinkList() {
+        head = tail = NULL;
+    }
+    ~OneLinkList() {
+        while (head != NULL) pop_back();
+    }
+    
+    void push_back(int data) {
+        auto nd = new Node(data);
+        if (head == NULL) head = nd;
+        if (tail != NULL) tail->next = nd;
+        tail = nd;
+    }
+    void pop_back() {
+        if (tail == NULL) return;
+        if (head == tail) {
+            delete tail;
+            head = tail = NULL;
+            return;
+        }
+        auto tmp = head;
+        for (; tmp->next == tail; tmp = tmp->next);
+        tmp->next = NULL;
+        delete tail;
+        tail = tmp;
+    }
+};
+
+int main() {
+    OneLinkList arr;
+    int c = 0, t, k =0;
+    ifstream fin("input.txt");
+    while (fin >> t)
+        arr.push_back(t);
+    auto nd = arr.head;
+    while (nd) {
+        c = c + nd->val;
+        k++;
+        nd = nd->next;
+    }
+    c = c / k;
+    cout << c;
+}
+3
+#include <iostream>
+#include <fstream>
+#include <sstream>
+using namespace std;
+
+class Node
+{
+public:
+    int data;
+    Node* next;
+    Node* prev;
+
+public:
+    Node(int data)
+    {
+        this->data = data;
+        this->next = NULL;
+        this->prev = NULL;
+    }
+};
+
+class List
+{
+public:
+    Node* head;
+    Node* tail;
+
+public:
+    List()
+    {
+        this->head = NULL;
+        this->tail = NULL;
+    }
+
+    void push_back(int data)
+    {
+        Node* node = new Node(data);
+
+        if (head == NULL)
+        {
+            head = node;
+            tail = node;
+        }
+        else
+        {
+            if (tail->data != data)
+            {
+                tail->next = node;
+                node->prev = tail;
+                tail = node;
+            }
+        }
+    }
+};
+
+int main()
+{
+    List list;
+    ifstream input("input.txt");
+    ofstream output("output.txt");
+    string l;
+
+    while (getline(input, l))
+    {
+        istringstream iss(l);
+        int num;
+        while (iss >> num)
+            list.push_back(num);
+    }
+
+    for (Node* node = list.head; node != NULL; node = node->next)
+        cout << node->data << " ";
+
+    return 0;
+}
+4
+#define _CRT_SECURE_NO_WARNINGS
+#include <iostream>
+
+using namespace std;
+
+typedef struct Node
+{
+    int val;
+    struct Node* next;
+    struct Node* prev;
+}TList;
+TList* addNode(int newNum)
+{
+    TList* p = (TList*)malloc(sizeof(TList));
+    if (p)
+    {
+        p->val = newNum;
+        p->next = NULL;
+    }
+    return p;
+}
+
+TList* addToHead(TList* head, int val)
+{
+    TList* cur = addNode(val);
+    if (cur)
+    {
+        cur->next = head;
+        cur->prev = NULL;
+        head->prev = cur;
+    }
+    return cur;
+}
+
+TList* deleteNode(TList* head, int val)
+{
+    TList* curr = head;
+    TList* prev = NULL;
+    while (curr)
+    {
+        if (curr->val == val)
+        {
+            if (prev == NULL)
+            {
+                head = curr;
+                head->prev = NULL;
+            }
+            else if (prev->prev == NULL)
+            {
+                head = curr;
+                head->prev = NULL;
+            }
+            else
+            {
+                (prev->prev)->next = curr;
+                curr->prev = prev->prev;
+                delete prev;
+            }
+        }
+        prev = curr;
+        curr = curr->next;
+    }
+    return head;
+}
+
+void printList(TList* head)
+{
+    TList* curr = head;
+    while (curr)
+    {
+        cout << curr->val << " ";
+        curr = curr->next;
+    }
+}
+
+int main()
+{
+    int temp, num;
+    FILE* in, out;
+
+    in = fopen("input.txt", "rt");
+
+    fscanf(in, "%d\n", &num);
+    fscanf(in, "%d ", &temp);
+
+    TList* head = (TList*)malloc(sizeof(TList));
+
+    head->val = temp;
+    head->next = NULL;
+
+    while (fscanf(in, "%d ", &temp) == 1)
+    {
+        head = addToHead(head, temp);
+    }
+    head = deleteNode(head, num);
+    printList(head);
+    return 0;
+}
+
+5
+#define _CRT_SECURE_NO_WARNINGS
+#include <iostream>
+
+using namespace std;
+
+typedef struct Node
+{
+    int data;
+    struct Node* prev;
+    struct Node* next;
+}TList;
+
+TList* initList(int newNum)
+{
+    TList* p = (TList*)malloc(sizeof(TList));
+    p->data = newNum;
+    p->next = NULL;
+    p->prev = NULL;
+    return(p);
+}
+
+int main()
+{
+    int temp;
+    FILE* in;
+    in = fopen("input.txt", "rt");
+    TList* p, * q, * head = (TList*)malloc(sizeof(TList));
+    head->data = 0;
+    head->prev = NULL;
+    head->next = NULL;
+    while (fscanf(in, "%d ", &temp) == 1) 
+    {
+        p = head;
+        while (p->next != NULL && p->next->data < temp)
+        {
+            p = p->next;
+        }
+        if (p->next != NULL && p->next->data == temp)
+        {
+            continue;
+        }
+        q = (TList*)malloc(sizeof(TList));
+        q->data = temp;
+        q->next = p->next;
+        q->prev = p;
+        p->next = q;
+    }
+    fclose(in);
+    p = head->next;
+    while (p)
+    {
+        cout << p->data << " ";
+        p = p->next;
+    }
+    
+}
+6
+#define _CRT_SECURE_NO_WARNINGS
+#include <iostream>
+
+using namespace std;
+
+int n, k;
+
+typedef struct Node
+{
+    int val;
+    struct Node* prev;
+    struct Node* next;
+}TList;
+
+TList* addNode(int newNum)
+{
+    TList* p = (TList*)malloc(sizeof(TList));
+    if (p)
+    {
+        p->val = newNum;
+        p->prev = NULL;
+        p->next = NULL;
+    }
+    return p;
+}
+
+void addToTail(TList* head, TList* prev, int val)
+{
+    TList* cur = addNode(val);
+    if (cur)
+    {
+        if (cur->val == n)
+        {
+            cur->next = head;
+            cur->prev = prev;
+            prev->next = cur;
+            head->prev = cur;
+        }
+        else
+        {
+            cur->next = prev->next;
+            cur->prev = prev;
+            prev->next = cur;
+
+        }
+    }
+}
+
+void deleteNode(TList* p)
+{
+    (p->prev)->next = p->next;
+    (p->next)->prev = p->prev;
+}
+
+int main()
+{
+    FILE* in, * out;
+
+    in = fopen("input.txt", "rt");
+
+    fscanf(in, "%d %d", &n, &k);
+    fclose(in);
+
+    TList* head = (TList*)malloc(sizeof(TList));
+
+    head->val = 1;
+    head->next = NULL;
+    head->prev = NULL;
+
+    TList* prev;
+
+    for (int i = 1; i < n; i++)
+    {
+        prev = head;
+        while (prev->next)
+        {
+            prev = prev->next;
+        }
+        addToTail(head, prev, i + 1);
+    }
+    prev = head;
+    while (n != 1)
+    {
+        for (int i = 1; i < k; i++)
+        {
+            prev = prev->next;
+        }
+        deleteNode(prev);
+        prev = prev->next;
+        n--;
+    }
+
+    cout << prev->val;
+    return 0;
+}
+7
+#define _CRT_SECURE_NO_WARNINGS
+#include <iostream>
+
+using namespace std;
+
+typedef struct Node
+{
+    int data;
+    struct Node* next;
+    struct Node* prev;
+} TList;
+
+TList* addNode(int newNum)
+{
+    TList* p = (TList*)malloc(sizeof(TList));
+    if (p)
+    {
+        p->data = newNum;
+        p->next = NULL;
+        p->prev = NULL;
+    }
+    return p;
+}
+
+TList* addToHead(TList* head, int data)
+{
+    TList* cur = addNode(data);
+    if (cur)
+    {
+        cur->next = head;
+        cur->prev = NULL;
+        head->prev = cur;
+    }
+    return cur;
+}
+
+int main()
+{
+    FILE* in;
+    int n, m, temp;
+    in = fopen("input.txt", "rt");
+    fscanf(in, "%d %d", &n, &m);
+    TList* p, * q;
+ 
+    fscanf(in, "%d ", &temp);
+    TList* head_1 = (TList*)malloc(sizeof(TList));
+    head_1->data = temp;
+    head_1->next = NULL;
+    head_1->prev = NULL;
+
+    for (int i = 1; i < n; i++)
+    {
+        fscanf(in, "%d ", &temp);
+        head_1 = addToHead(head_1, temp);
+    }
+
+
+    fscanf(in, "%d ", &temp);
+    TList* head_2 = (TList*)malloc(sizeof(TList));
+    head_2->data = temp;
+    head_2->next = NULL;
+    head_2->prev = NULL;
+
+    for (int i = 1; i < m; i++)
+    {
+        fscanf(in, "%d ", &temp);
+        head_2 = addToHead(head_2, temp);
+    }
+    p = head_1;
+    q = head_2;
+
+    while ((n != 0) && (m != 0))
+    {
+        if ((n != 0) && (m != 0))
+        {
+            if (p->data == q->data)
+            {
+                n--; 
+                m--;
+                cout << p->data << " " << q->data << " ";
+                p = p->next;
+                q = q->next;
+            }
+            else if (p->data > q->data)
+            {
+                n--;
+                cout << p->data << " ";
+                p = p->next;
+            }
+            else
+            {
+                m--;
+                cout << q->data << " ";
+                q = q->next;
+            }
+        }
+        else if ((n != 0) && (m == 0))
+        {
+            while (n != 0)
+            {
+                n--;
+                cout << p->data << " ";
+                p = p->next;
+            }
+        }
+        else
+        {
+            while (m != 0)
+            {
+                m--;
+                cout << q->data << " ";
+                q = q->next;
+            }
+        }
+    }
+    if ((n != 0) && (m == 0))
+    {
+        while (n != 0)
+        {
+            n--;
+            cout << p->data << " ";
+            p = p->next;
+        }
+    }
+    else
+    {
+        while (m != 0)
+        {
+            m--;
+            cout << q->data << " ";
+            q = q->next;
+        }
+    }
+    return 0;
+}
+8
+#define _CRT_SECURE_NO_WARNINGS
+#include <iostream>
+
+using namespace std;
+
+class Node
+{
+public:
+    int data;
+    char text[8];
+    Node* next;
+    Node* prev;
+
+public:
+    Node(int data, const char* str)
+    {
+        this->data = data;
+        strcpy(this->text, str);
+        this->next = NULL;
+        this->prev = NULL;
+    }
+};
+
+class OneLinkedList
+{
+public:
+    Node* head;
+    Node* tail;
+public:
+    OneLinkedList()
+    {
+        this->head = this->tail = NULL;
+    }
+    void push_back(int data, const char* str)
+    {
+        Node* node = new Node(data, str);
+        if (head == NULL)
+        {
+            head = node;
+        }
+        if (tail != NULL)
+        {
+            tail->next = node;
+            node->prev = tail;
+        }
+        tail = node;
+    }
+};
+int main()
+{
+    FILE* in;
+    int key, n;
+    char str[8];
+
+    OneLinkedList* lst = new OneLinkedList[1000001];
+
+    in = fopen("input.txt", "rt");
+    fscanf(in, "%d", &n);
+
+    for (int i = 0; i < n; i++)
+    {
+        fscanf(in, "%d %s", &key, str);
+        lst[key].push_back(key, str);
+    }
+    for (int i = 0; i < 1000001; i++)
+    {
+        if (lst[i].head != NULL && lst[i].tail != NULL)
+        {
+            for (Node* node = lst[i].head; node != NULL; node = node->next)
+            {
+                cout << node->data << " " << node->text << endl;
+            }
+        }
+    }
+    return 0;
+}
+9
+#define _CRT_SECURE_NO_WARNINGS
+#include <iostream>
+#include <cstdlib>
+#include <cstdio>
+#include <ctime>
+
+using namespace std;
+
+class Node
+{
+public:
+    int data;
+    Node* next;
+    Node* next_big;
+    int dist;
+    Node(int data) : data(data), next(nullptr), next_big(nullptr), dist(0) {}
+};
+
+class List
+{
+public:
+    Node* head;
+    List() : head(nullptr) {}
+    void add_element(int index, int data)
+    {
+        Node* p = new Node(data);
+        p->next = nullptr;
+        bool is_big = (rand() % 100 == 99) ? true : false;
+        if (index == 0)
+        {
+            if (is_big)
+            {
+                p->next_big = head;
+                p->dist = 1;
+            }
+            else
+            {
+                p->next_big = head->next_big;
+                p->dist = head->dist + 1;
+                head->dist = -1;
+            }
+            p->next = head;
+            head = p;
+            return;
+        }
+        int c_ind = 0;
+        Node* list = head;
+        Node* p_big = head;
+        while (c_ind + list->dist <= index && list->next_big != nullptr)
+        {
+            c_ind += list->dist;
+            p_big = list;
+            list = list->next_big;
+        }
+        Node* cur_big = list;
+        c_ind = index - c_ind;
+        for (int j = 1; j < c_ind; ++j)
+            list = list->next;
+        if (c_ind == 0)
+        {
+            list = p_big;
+            for (int j = 1; j < p_big->dist; ++j)
+                list = list->next;
+            if (is_big)
+            {
+                p->dist = 1;
+                p->next_big = cur_big;
+                p_big->next_big = p;
+            }
+            else
+            {
+                p_big->dist++;
+                p->dist = -1;
+            }
+            p->next = cur_big;
+            list->next = p;
+            return;
+        }
+        if (is_big)
+        {
+            if (cur_big->next_big != nullptr)
+            {
+                p->next_big = cur_big->next_big;
+                p->dist = cur_big->dist - c_ind + 1;
+            }
+            else
+            {
+                p->dist = 0;
+                p->next_big = nullptr;
+            }
+            cur_big->next_big = p;
+            cur_big->dist = c_ind;
+        }
+        else
+        {
+            p->dist = -1;
+            cur_big->dist++;
+        }
+        p->next = list->next;
+        list->next = p;
+    }
+    void print_list(int index)
+    {
+        int cur_ind = 0;
+        Node* list = head;
+        while (cur_ind + list->dist <= index && list->next_big != nullptr)
+        {
+            cur_ind += list->dist;
+            list = list->next_big;
+        }
+        cur_ind = index - cur_ind;
+        for (int j = 0; j < cur_ind; j++)
+            list = list->next;
+        cout << list->data << "\n";
+    }
+};
+int main()
+{
+    srand((unsigned)time(NULL));
+    int n;
+    cin >> n;
+    int a, in, num;
+    cin >> a >> in >> num;
+    List list;
+    Node* firstNode = new Node(num);
+    list.head = firstNode;
+    for (int i = 1; i < n; i++)
+    {
+        cin >> a;
+        if (a == 0)
+        {
+            cin >> in >> num;
+            list.add_element(in, num);
+        }
+        else if (a == 1)
+        {
+            cin >> in;
+            list.print_list(in);
+        }
+    }
+    return 0;
+}

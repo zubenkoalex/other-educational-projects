@@ -1,0 +1,188 @@
+1
+#include <iostream>
+#include <stdio.h> 
+#include <math.h> 
+using namespace std;
+
+void permut_to_invtab(int a[], int b[], int n)
+{
+	int invert_index;
+	for (int i = 1; i <= n; i++)
+	{
+		int invert = 0;
+		for (invert_index = 0; a[invert_index] != i; invert_index++);
+
+		for (int j = invert_index; j >= 0; j--)
+		{
+			if (i < a[j])
+				invert++;
+
+		}
+		cout << invert;
+		cout << " ";
+	}
+}
+int main() 
+{
+	int a[1000];
+	int b[1000];
+	int n;
+
+	cin >> n;
+
+	int perestanovka;
+	
+	for (int i = 0; i < n; i++)
+	{ 
+		cin >> perestanovka;
+		a[i] = perestanovka;
+	}
+	
+	permut_to_invtab(a, b, n);
+}
+2
+#include <iostream>
+#include <stdio.h>
+#include <math.h>
+using namespace std;
+
+
+int invtab_to_permut(int b[], int a[], int n) {
+    int j = 0;
+    bool q = true;
+    for (int i = 1; i <= n; i++)
+    {
+        j = b[n - i];
+        if (j > i - 1) 
+        {
+            cout << "NO";
+            q = false;
+        }
+        for (int i1 = i; i1 >= j - 1; i1--)
+        {
+            a[i1 + 1] = a[i1];
+        }
+        a[j] = n - i + 1;
+    }
+    if (q == true)
+    {
+        for (int i = 0; i < n; i++)
+        {
+            cout << a[i];
+            cout << " ";
+        }
+            
+    }
+    return 0;
+}
+
+int main(void)
+{
+    int b[1000];
+    int a[1000];
+    int n = 0;
+    cin >> n;
+    for (int i = 0; i < n; i++)
+        cin>>b[i];
+    invtab_to_permut(b, a, n);
+}
+3
+#include <iostream>
+#include <algorithm>
+using namespace std;
+
+void next_permut(int a[], int n)
+{
+    int i = n - 2;
+
+    while (i >= 0 && a[i] >= a[i + 1])
+    {
+        i--;
+    }
+
+    if (i >= 0)
+    {
+        int j = n - 1;
+        while (j > i && a[j] <= a[i]) 
+        {
+            j--;
+        }
+        swap(a[i], a[j]);
+    }
+
+    reverse(a + i + 1, a + n);
+}
+
+int main() {
+    int n;
+    cin >> n;
+
+    int* a = new int[n];
+    for (int i = 0; i < n; i++) 
+    {
+        cin >> a[i];
+    }
+
+    next_permut(a, n);
+
+    for (int i = 0; i < n; i++)
+    {
+        cout << a[i] << " ";
+    }
+
+    return 0;
+}
+4
+#include <iostream>
+#include <algorithm>
+#include <vector>
+using namespace std;
+
+string next_string(string s)
+{
+    int n = s.size();
+
+    int i = n - 2;
+    while (i >= 0 && s[i] >= s[i + 1])
+    {
+        i--;
+    }
+
+    int j = i + 1;
+    for (int k = i + 1; k < n; k++)
+    {
+        if (s[k] > s[i] && s[k] < s[j])
+        {
+            j = k;
+        }
+    }
+
+    swap(s[i], s[j]);
+
+    reverse(s.begin() + i + 1, s.end());
+
+    return s;
+}
+
+int main()
+{
+    int n;
+    cin >> n;
+
+    vector<char> letters(n);
+    for (int i = 0; i < n; i++)
+    {
+        cin >> letters[i];
+    }
+
+    string original_string(letters.begin(), letters.end());
+
+    string result = next_string(original_string);
+
+    for (char c : result)
+    {
+        cout << c << " ";
+    }
+
+    return 0;
+}

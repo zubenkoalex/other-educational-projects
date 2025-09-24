@@ -1,0 +1,23 @@
+﻿<Window x:Class="Laba4.View.Authorization.AuthorizationWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Laba4.View.Authorization"
+        mc:Ignorable="d"
+        Title="AuthorizationWindow" Height="300" Width="300" WindowStartupLocation="CenterScreen">
+    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+        <StackPanel Margin="15" Orientation="Horizontal">
+            <TextBox Name="EmailTextBox" MinWidth="120"/>
+            <Label Content="Email"/>
+        </StackPanel>
+        <StackPanel Margin="15" Orientation="Horizontal">
+            <PasswordBox Name="PasswordBox" MinWidth="120"/>
+            <Label Content="Пароль"/>
+        </StackPanel>
+        <StackPanel Margin="15" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button Margin="0 0 15 0" Content="Войти" Click="LoginButton_Click" MinWidth="80"/>
+            <Button Margin="0 0 15 0" Content="Регистрация" Click="RegistrationButton_Click" MinWidth="80"/>
+        </StackPanel>
+    </StackPanel>
+</Window>

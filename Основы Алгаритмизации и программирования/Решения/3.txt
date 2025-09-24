@@ -1,0 +1,519 @@
+1
+#include <iostream>
+#include <string>
+using namespace std;
+unsigned long long convert(int n, int b)
+{
+    string otv = "";
+    int k;
+    if ((2 <= b <= 16) && ((0 < n) && (n <= 1000000))) {
+        while (0<n)
+        {
+            k = n % b;
+            if (k <= 9)
+                otv = char('0' + k) + otv;
+            else
+                otv = char('a' + k - 10) + otv;
+            n /= b;
+        }
+        cout << otv << "\n";
+        return 0;
+    }
+    else {
+        cout << "0";
+        return 0;
+    }
+}
+
+int main()
+{
+    int b, N;
+    cin >> b >> N; 
+    convert(N, b);
+}
+2
+#include <iostream>
+#include <cmath>
+#include <string>
+using namespace std;
+unsigned long long convert2(string n, int b) 
+{
+    int otv = 0;
+    int stepen = 0;
+    for (int i = n.size() - 1; i >= 0; i--)
+    {
+        int chislo = (isdigit(n[i]) ? n[i] - '0' : n[i] - 'a' + 10);
+        otv = otv + chislo * pow(b, stepen);
+        stepen++;
+    }
+    cout << otv << "\n";
+    return 0;
+}
+
+int main() 
+{
+    int b;
+    string n;
+    cin >> b >> n;
+    convert2(n, b);
+}
+3
+#include <iostream>
+#include <string>
+#include <iomanip>
+using namespace std;
+int main()
+{
+    int b, k = 0;
+    float n;
+
+    string a = "0.";
+
+    cin >> b >> k;
+    cin >> n;
+
+    int* mas = new int[k];
+
+    int i = 0;
+    while (k != i)
+    {
+        if (n == (long long)n) break;
+        if (i == 0)
+            n = (n - (int)n) * b;
+        else
+            n = (round((n - (long long)n) * 100000) / 100000) * b;
+        mas[i] = (long long)n;
+        i++;
+    }
+
+    int j = 0;
+    while (j < i)
+    {
+        if (mas[j] <= 9)
+            a += char('0' + mas[j]);
+        else
+            a += char('a' + mas[j] - 10);
+        j++;
+    }
+
+    if (k > 0)
+     cout << a;
+    else
+        cout << "0";
+}
+4
+#include <iostream>
+#include <string>
+#include <iomanip>
+using namespace std;
+float drob(int osn, string chislo)
+{
+    float otv = 0;
+    int stepen = -1;
+
+    for (int j = 2; j < chislo.size(); j++)
+    {
+        int zifra;
+        if (chislo[j] >= '0' && chislo[j] <= '9')
+            zifra= chislo[j] - '0';
+        else
+            zifra = chislo[j] - 'a' + 10;
+        otv += (zifra * pow(osn, stepen));
+        stepen--;
+    }
+
+    return otv;
+}
+int main()
+{
+    int osn;
+    string chislo;
+    cin >> osn >> chislo;
+    cout << fixed << setprecision(5) << drob(osn, chislo);
+    return 0;
+}
+5
+#include <iostream>
+#include <string>
+using namespace std;
+unsigned long long perevod(const string& ischislo, int isosn)
+{
+    if (ischislo == "0")
+    {
+        return 0;
+    }
+    unsigned long long otv = 0;
+    int stepen = 0;
+    for (int i = ischislo.length() - 1; i >= 0; --i)
+    {
+        unsigned long long chislo;
+        if (ischislo[i] >= '0' && ischislo[i] <= '9')
+            chislo = ischislo[i] - '0';
+        else
+            chislo = ischislo[i] - 'a' + 10;
+        otv += chislo * pow(isosn, stepen);
+        stepen++;
+    }
+
+    return otv;
+}
+string dvoich(unsigned long long itosn, unsigned long long otv)
+{
+    string itchislo= "";
+    while (otv != 0)
+    {
+        unsigned long long ost = otv % itosn;
+
+        if (ost <= 9&&ost>=0)
+            itchislo = char('0' + ost) + itchislo;
+        else
+        {
+            itchislo = char('a' + (ost - 10)) + itchislo;
+        }
+        otv /= itosn;
+    }
+    return itchislo;
+}
+int main()
+{
+    string ischislo;
+    unsigned long long isosn, itosn;
+
+    cin >> isosn >> itosn >> ischislo;
+    if ((isosn > 1) && (itosn <= 35))
+    {
+        unsigned long long otv = perevod(ischislo, isosn);
+
+        string itchislo = dvoich(itosn, otv);
+
+        cout << itchislo;
+        return 0;
+    }
+    else
+        return 0;
+}
+6
+#include <iostream>
+#include <string>
+#include <cmath>
+
+using namespace std;
+
+int int10(string n, int b1)
+{
+    long long int k = 0;
+    long long int s = 1;
+    for (int i = n.length() - 1; i >= 0; i--)
+    {
+        int a = 0;
+        switch (n[i])
+        {
+        case('a'):
+            a = 10;
+            break;
+        case('b'):
+            a = 11;
+            break;
+        case('c'):
+            a = 12;
+            break;
+        case('d'):
+            a = 13;
+            break;
+        case('e'):
+            a = 14;
+            break;
+        case('f'):
+            a = 15;
+            break;
+        default:
+            a = n[i] - '0';
+            break;
+        }
+        k += a * s;
+        s *= b1;
+    }
+
+    return k;
+}
+
+string intb2(int n, int b2)
+{
+    if (n == 0)
+        return "0";
+
+    string a = "";
+
+    int k = n;
+    int m = 0;
+    while (k != 0)
+    {
+        k /= b2;
+        m++;
+    }
+
+    int* ostb = new int[m];
+
+    int i = 0;
+    while (n != 0)
+    {
+        ostb[i] = n % b2;
+        n /= b2;
+        i++;
+    }
+
+    for (int i = m - 1; i >= 0; i--)
+    {
+        switch (ostb[i])
+        {
+        case(10):
+            a += "a";
+            break;
+        case(11):
+            a += "b";
+            break;
+        case(12):
+            a += "c";
+            break;
+        case(13):
+            a += "d";
+            break;
+        case(14):
+            a += "e";
+            break;
+        case(15):
+            a += "f";
+            break;
+        default:
+            a += to_string(ostb[i]);
+            break;
+        }
+    }
+    return a;
+}
+
+float ft10(string n, int b1)
+{
+    int k = -1;
+    float c = 0;
+
+    for (int i = 0; i < n.length(); i++)
+    {
+        int a = 0;
+        switch (n[i])
+        {
+        case('a'):
+            a = 10;
+            break;
+        case('b'):
+            a = 11;
+            break;
+        case('c'):
+            a = 12;
+            break;
+        case('d'):
+            a = 13;
+            break;
+        case('e'):
+            a = 14;
+            break;
+        case('f'):
+            a = 15;
+            break;
+        default:
+            a = n[i] - '0';
+            break;
+        }
+        c += a * pow(b1, k);
+        k--;
+    }
+
+    return c;
+}
+
+string ftb2(float n, int k, int b2)
+{
+    string a = ".";
+    int* arr = new int[k];
+
+    int i = 0;
+    while (k != i)
+    {
+        if (n == floor(n)) break;
+        else if (floor((n + 0.00001) * 100000) == (floor(n + 0.00001)) * 100000) break;
+
+        if (i == 0)
+            n = (n - floor(n)) * b2;
+        else
+            n = (round((n - floor(n)) * 1000000) / 1000000) * b2;
+
+        arr[i] = floor(n + 0.00001);
+        i++;
+    }
+
+    int l = i - 1;
+    while (arr[l] == 0)
+    {
+        arr[l] = -1;
+        l--;
+    }
+
+    for (int j = 0; j < i; j++)
+    {
+         switch (arr[j])
+        {
+        case(-1):
+            a += "";
+            break;
+        case(10):
+            a += "a";
+            break;
+        case(11):
+            a += "b";
+            break;
+        case(12):
+            a += "c";
+            break;
+        case(13):
+            a += "d";
+            break;
+        case(14):
+            a += "e";
+            break;
+        case(15):
+            a += "f";
+            break;
+        default:
+            a += to_string(arr[j]);
+            break;
+        }
+    }
+
+    if (k > 0)
+        return a;
+    else
+        return "";
+}
+
+string getint(string n)
+{
+    string a = "";
+    for (int i = 0; i < n.length(); i++)
+    {
+        if (n[i] == '.')
+            break;
+        a += n[i];
+    }
+
+    return a;
+}
+
+string getfloat(string n)
+{
+    string a = "";
+
+    int k = 0;
+
+    for (int i = 0; i < n.length(); i++)
+    {
+        if (n[i] == '.')
+        {
+            k++;
+            continue;
+        }
+
+        if (k == 1)
+            a += n[i];
+    }
+
+    return a;
+}
+
+bool check(string n, int b1)
+{
+    bool b = false;
+    int g = 0;
+
+    for (int i = 0; i < n.length(); i++)
+    {
+        if (n[i] == '.')
+            g++;
+
+        if (n[i] == '-')
+        {
+            b = true;
+            break;
+        }
+
+        int a = 0;
+        switch (n[i])
+        {
+        case('a'):
+            a = 10;
+            break;
+        case('b'):
+            a = 11;
+            break;
+        case('c'):
+            a = 12;
+            break;
+        case('d'):
+            a = 13;
+            break;
+        case('e'):
+            a = 14;
+            break;
+        case('f'):
+            a = 15;
+            break;
+        default:
+            a = n[i] - '0';
+            break;
+        }
+
+        if (a >= b1)
+        {
+            b = true;
+            break;
+        }
+    }
+
+    if (g >= 2)
+        return true;
+
+    return b;
+}
+
+int main()
+{
+    int b1, b2, k = 0;
+    string n;
+    string result = "";
+
+    cin >> b1 >> b2 >> k;
+    cin >> n;
+
+    if (check(n, b1))
+    {
+        cout << "NO";
+        return 0;
+    }
+
+    string i = getint(n);
+    string f = getfloat(n);
+
+    int c = int10(i, b1);
+    string g = intb2(c, b2);
+
+    float d = ft10(f, b1);
+    string h = ftb2(d, k, b2);
+
+    if (d > 0)
+        result = g + h;
+    else
+        result = g;
+
+    cout << result;
+
+    return 0;
+}

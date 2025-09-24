@@ -1,0 +1,40 @@
+﻿<Window x:Class="lab_7_paul.Windows.AddNewEqip"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:lab_7_paul.Windows"
+        mc:Ignorable="d"
+        Title="AddNewEqip" Height="389" Width="400">
+    <StackPanel Margin="0,0,0,49">
+        <StackPanel Margin="15 15 0 0" Orientation="Horizontal">
+            <TextBox Name="boxID" MinWidth="120"/>
+            <Label Content="ID" Width="151"/>
+        </StackPanel>
+        <StackPanel Margin="15 15 0 0" Orientation="Horizontal">
+            <TextBox Name="boxName" MinWidth="120"/>
+            <Label Content="Название Оборудования" Width="151"/>
+        </StackPanel>
+        <StackPanel Margin="15 15 0 0" Orientation="Horizontal">
+            <TextBox Name="boxDescription" MinWidth="120"/>
+            <Label Content="Описание"/>
+        </StackPanel>
+        <StackPanel Margin="15 15 0 0" Orientation="Horizontal">
+            <TextBox Name="boxModel" MinWidth="120"/>
+            <Label Content="Модель"/>
+        </StackPanel>
+        <StackPanel Margin="15 15 0 0" Orientation="Horizontal">
+            <TextBox Name="boxClient" MinWidth="120"/>
+            <Label Content="Клиент"/>
+        </StackPanel>
+        <StackPanel Margin="15 15 0 0" Orientation="Horizontal">
+            <TextBox Name="boxnumber" MinWidth="120"/>
+            <Label Content="Номер телефона"/>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" Margin="15" HorizontalAlignment="Center">
+            <Button Margin="0 0 15 0" Content="Добавить" Click="Add_Click"/>
+            <Button Content="Отмена" Click="Cloce_Click"/>
+        </StackPanel>
+
+    </StackPanel>
+</Window>

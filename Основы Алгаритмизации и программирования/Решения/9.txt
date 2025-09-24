@@ -1,0 +1,482 @@
+1
+#define _CRT_SECURE_NO_WARNING
+#include <iostream>
+#include <stdio.h>
+#include <stdlib.h>
+using namespace std;
+ 
+void mf(int* arr, int n);
+ 
+int main() {
+    setlocale(LC_ALL, "");
+    FILE* inp = fopen("input.txt", "r");
+    int i = 0, n = 0, quantity = 0;
+    char ch;
+    int* arr = new int[10000000];
+    while (!feof(inp)) {
+        fscanf_s(inp, "%c", &ch);
+        if ((int(ch) > 12)) {
+            arr[i] = int(ch);
+            i++;
+            quantity++;
+        }
+        else if (int(ch) < 0) {
+            arr[i] = int(ch) + 256;
+            i++;
+            quantity++;
+        }
+    }
+    mf(arr, quantity);
+    i = 1;
+    while (quantity > 0) {
+        n = 1;
+        while (arr[i] == arr[i - 1]) {
+            n++;
+            i++;
+            --quantity;
+        }
+        cout << arr[i - 1] << " : " << char(arr[i - 1]) << " - " << n << endl;
+        i++;
+        --quantity;
+    }
+    fclose(inp);
+}
+ 
+void mf(int* arr, int n) {
+    int i = 0, j = n - 1, middle = arr[n / 2];
+    do {
+        while (arr[i] < middle) i++;
+        while (arr[j] > middle) j--;
+        if (i <= j) {
+            int tmp = arr[i];
+            arr[i] = arr[j];
+            arr[j] = tmp;
+            i++;
+            j--;
+        }
+    } while (i <= j);
+    if (j > 0) mf(arr, j + 1);
+    if (i < n) mf(&arr[i], n - i);
+}
+2
+#include <iostream>
+#include <fstream>
+#include <map>
+#include <string>
+using namespace std;
+
+int main() 
+{
+    ifstream input("input.txt");
+    map<int, int> wordLengths;
+
+    if (input.is_open()) 
+    {
+        string word;
+        while (input >> word) 
+        {
+            wordLengths[word.length()]++;
+        }
+        input.close();
+
+        ofstream output("output.txt");
+        for (const auto& pair : wordLengths) 
+        {
+            output << pair.first << " - " << pair.second << endl;
+        }
+        output.close();
+    }
+    else 
+    {
+        return 1;
+    }
+
+    return 0;
+}
+3
+using namespace std;
+#include <iostream>
+#include <string>
+#include <fstream>
+ 
+int main() {
+    string ln;
+    ifstream inp("input.txt");
+    int i = 0;
+    if (inp.is_open()) {
+        while (getline(inp, ln)) {
+            i++;
+            cout << ln << " " << i << endl;
+        }
+    }
+    ofstream outp;
+    outp.open("output.txt");
+    if (outp.is_open())
+        outp << i << endl;
+    inp.close();
+    outp.close();
+}
+4
+#define _CRT_SECURE_NO_WARNING
+#include <iostream>
+#include <stdio.h>
+#include <stdlib.h>
+using namespace std;
+ 
+void mf(int* arr, int n);
+ 
+int main() {
+    FILE* inp = fopen("input.txt", "r");
+    int i = 0, n = 0, j = 0, quantity = 0;
+    char ch, a = '#';
+    int* arr = new int[10000000];
+    while (!feof(inp)) {
+        fscanf_s(inp, "%c", &ch);
+        if ((int(ch) > 12)) {
+            arr[i] = int(ch);
+            i++;
+            quantity++;
+        }
+    }
+    mf(arr, quantity);
+    i = 1;
+    while (quantity > 0) {
+        n = 1;
+        while (arr[i] == arr[i - 1]) {
+            n++;
+            i++;
+            --quantity;
+        }
+        a = '#';
+        cout << char(arr[i - 1]) << " ";
+        for (j = 0; j < n; j++) cout << a;
+        cout << endl;
+        i++;
+        --quantity;
+    }
+}
+ 
+void mf(int* arr, int n) {
+    int i = 0, j = n - 1, middle = arr[n / 2];
+    do {
+        while (arr[i] < middle) i++;
+        while (arr[j] > middle) j--;
+        if (i <= j) {
+            int tmp = arr[i];
+            arr[i] = arr[j];
+            arr[j] = tmp;
+            i++;
+            j--;
+        }
+    } while (i <= j);
+    if (j > 0) mf(arr, j + 1);
+    if (i < n) mf(&arr[i], n - i);
+}
+5
+using namespace std;
+#include <iostream>
+#include <stdio.h>
+#include <stdlib.h>
+#include <conio.h>
+#define ERROR_FILE_OPEN -3
+
+int main() {
+    FILE* in = NULL, * out = NULL;
+    long int num, a;
+    long float amount = 0;
+    in = fopen("input.bin", "rb");
+    while (!feof(in)) {
+        fread(&num, sizeof(int), 1, in);
+        if (feof(in))
+            break;
+        cout << num << " ";
+        amount += num;
+    }
+    a = floor(amount / 2);
+    out = fopen("output.bin", "wb");
+    fwrite(&a, sizeof(int), 1, out);
+    fclose(in);
+    fclose(out);
+}
+6
+using namespace std;
+#include <iostream>
+#include <fstream>
+#include <stdio.h>
+#define _CRT_SECURE_NO_WARNINGS
+
+int rev(int from);
+
+int main() {
+	int count, sum = 0, byte;
+	bool flag = true;
+	ifstream inp;
+	inp.open("input.bin", ios::binary | ios::in);
+	inp.read((char*)&count, sizeof(int));
+	if (count >= 1 && count <= 10000) flag = true;
+	else {
+		flag = false;
+		count = rev(count);
+	}
+	for (int i = 0; i < count; i++) {
+		inp.read((char*)&byte, sizeof(int));
+		if (!flag) byte = rev(byte);
+		sum += byte;
+	}
+	ofstream outp;
+	if (!flag) sum = rev(sum);
+	outp.open("output.bin", ios::binary | ios::out);
+	outp.write((char*)&sum, sizeof(int));
+	inp.close();
+	outp.close();
+}
+
+int rev(int a) {
+	int t;
+	char* f_byte = (char*)&a;
+	char* t_byte = (char*)&t;
+	t_byte[0] = f_byte[3];
+	t_byte[1] = f_byte[2];
+	t_byte[2] = f_byte[1];
+	t_byte[3] = f_byte[0];
+	return t;
+}
+7
+
+#include <stdio.h>
+#include <iostream>
+#include <math.h>
+using namespace std;
+
+
+void merge(const int* a, int ak, const int* b, int bk, int* res) {
+	int i = 0, j = 0, k = 0, x;
+	while ((i < ak) || (j < bk))
+	{
+		if (i == ak)
+			x = b[j++];
+		else if (j == bk)
+			x = a[i++];
+		else if (a[i] < b[j])
+			x = a[i++];
+		else x = b[j++];
+		res[k++] = x;
+	}
+}
+int main() {
+	long signed N = 0, M = 0;
+	FILE* in = NULL;
+	FILE* out = NULL;
+
+	in = fopen("input.bin", "rb");
+	out = fopen("output.bin", "wb");
+
+	fread(&N, sizeof(int), 1, in);
+	fread(&M, sizeof(int), 1, in);
+
+	int* a = new int[N]();
+	int* b = new int[M]();
+
+	int* r = new int[N + M]();
+
+	for (int i = 0; i < N; i++)
+		fread(&a[i], sizeof(int), 1, in);
+	for (int i = 0; i < M; i++)
+		fread(&b[i], sizeof(int), 1, in);
+
+	merge(a, N, b, M, r);
+	for (int i = 0; i < N + M; i++) {
+		fwrite(&r[i], sizeof(int), 1, out);
+	}
+
+	delete[] a;
+
+	delete[] b;
+
+	delete[] r;
+
+	fclose(in);
+
+	fclose(out);
+	return 0;
+}
+8
+using namespace std;
+#include <fstream>
+#include <iostream>
+
+int partition(int* a, int n, int pivot);
+
+int main() {
+    int arr_count = 0, pivot = 0;
+    ifstream inp;
+
+    inp.open("input.bin", ios::binary);
+    inp.read((char*)&arr_count, sizeof(int));
+    inp.read((char*)&pivot, sizeof(int));
+
+    int* inp_d = new int[arr_count];
+    for (int i = 0; i < arr_count; ++i)
+        inp.read((char*)&inp_d[i], sizeof(int));
+
+    const int result = partition(inp_d, arr_count, pivot);
+    ofstream outp;
+
+    outp.open("output.bin", ios::binary);
+    outp.write((const char*)&result, sizeof(int));
+
+    for (int i = 0; i < arr_count; ++i)
+        outp.write((const char*)&inp_d[i], sizeof(int));
+
+    inp.close();
+    outp.close();
+}
+
+int partition(int* inp_d, int arr_count, int pivot) {
+    int* temp = new int[arr_count];
+    int start = 0, end = arr_count - 1, c_l = 0, left{}, right{};
+    for (int i = 0; i < arr_count; ++i) {
+        if (inp_d[i] < pivot) {
+            c_l++;
+            temp[start++] = inp_d[i];
+        }
+        else if (inp_d[i] > pivot)
+            temp[end--] = inp_d[i];
+        else {
+            if (left < right) {
+                left++;
+                c_l++;
+                temp[start++] = inp_d[i];
+            }
+            else {
+                right++;
+                temp[end--] = inp_d[i];
+            }
+        }
+    }
+    for (int i = 0; i < arr_count; ++i) inp_d[i] = temp[i];
+    return c_l;
+}
+9
+using namespace std;
+#include <iostream>
+#include <stdlib.h>s
+#include <stdio.h>
+#include <conio.h>
+#define ERROR_FILE_OPEN -3
+
+void sortByMerge(int* arr, int n);
+
+int main() {
+    FILE* inp = NULL, * outp = NULL;
+    int num, n, i = 0;
+    int* arr = new int[1000000];
+    inp = fopen("input.bin", "rb");
+    while (!feof(inp)) 
+    {
+        fread(&num, sizeof(int), 1, inp);
+        if (feof(inp))
+            break;
+        arr[i] = num;
+        i++;
+    }
+    n = arr[0];
+    for (int o = 1; o < n + 1; o++) arr[o - 1] = arr[o];
+    sortByMerge(arr, n);
+
+    outp = fopen("output.bin", "wb");
+
+    for (int i = 0; i < n; i++)
+        fwrite(&arr[i], sizeof(int), 1, outp);
+
+    fclose(inp);
+    fclose(outp);
+}
+
+void sortByMerge(int* arr, int n) {
+    int temp = 1;
+    int* arr_temp = (int*)malloc(n * sizeof(int));
+    while (temp < n) {
+        int i = 0, l = 0, r = l + temp * 2, m = l + temp;
+        do {
+            if (m >= n) m = n;
+            if (r >= n) r = n;
+            int i1 = l, i2 = m;
+            while (i1 < m && i2 < r) {
+                if (arr[i1] < arr[i2]) arr_temp[i++] = arr[i1++];
+                else arr_temp[i++] = arr[i2++];
+            }
+            while (i1 < m) arr_temp[i++] = arr[i1++];
+            while (i2 < r) arr_temp[i++] = arr[i2++];
+            l = l + temp * 2;
+            r = r + temp * 2;
+            m = m + temp * 2;
+        } while (l < n + 5);
+        for (int i = 0; i < n; i++) arr[i] = arr_temp[i];
+        temp *= 2;
+    }
+}
+10
+#include <iostream>
+#include <conio.h>
+#include <stdio.h>
+#include <stdlib.h>
+#define ERROR_FILE_OPEN -3
+
+using namespace std;
+
+void quicksort(int* a, int n) 
+{
+    int i = 0, j = n - 1, mid = a[n / 2];
+    do {
+        while (a[i] < mid) {
+            i++;
+        }
+        while (a[j] > mid) {
+            j--;
+        }
+        if (i <= j) {
+            int tmp = a[i];
+            a[i] = a[j];
+            a[j] = tmp;
+            i++;
+            j--;
+        }
+    } while (i <= j);
+    if (j > 0) {
+        quicksort(a, j + 1);
+    }
+    if (i < n) {
+        quicksort(&a[i], n - i);
+    }
+}
+
+int main() {
+    FILE* F1 = fopen("input.bin", "rb"), * F2 = fopen("output.bin", "wb");
+    int num, a, i = 0, j;
+    int* arr = new int[1000000];
+
+    while (!feof(F1)) {
+        fread(&num, sizeof(int), 1, F1);
+        if (feof(F1))
+        {
+            break;
+        }
+        arr[i] = num;
+        i++;
+    }
+    fclose(F1);
+
+    a = arr[0];
+    for (j = 1; j < a + 1; j++)
+    {
+        arr[j - 1] = arr[j];
+    }
+    quicksort(arr, a);
+
+    for (i = 0; i < a; i++) 
+    {
+        fwrite(&arr[i], sizeof(int), 1, F2);
+    }
+    fclose(F2);
+}

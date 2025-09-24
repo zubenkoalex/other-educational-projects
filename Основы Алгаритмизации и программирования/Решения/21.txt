@@ -1,0 +1,596 @@
+1
+#include <bits/stdc++.h>
+using namespace std;
+
+const int INF = 1000000000;
+
+int main() {
+    ifstream input("input.txt");
+    ofstream output("output.txt");
+
+    int n;
+    input >> n;
+
+    int s1, s2;
+    input >> s1 >> s2;
+    s1--;
+    s2--;
+
+    vector<vector<pair<int, int>>> graph(n);
+    int si, sj, k;
+    while (input >> si >> sj >> k) {
+        si--;
+        sj--;
+        graph[si].push_back(make_pair(sj, k));
+        graph[sj].push_back(make_pair(si, k));
+    }
+
+    vector<int> d(n, INF);
+    d[s1] = 0;
+    priority_queue<pair<int, int>, vector<pair<int, int>>, greater<pair<int, int>>> q;
+    q.push(make_pair(0, s1));
+    while (!q.empty()) {
+        int v = q.top().second;
+        q.pop();
+
+        for (auto edge : graph[v]) {
+            int to = edge.first;
+            int len = edge.second;
+
+            if (d[v] + len < d[to]) {
+                d[to] = d[v] + len;
+                q.push(make_pair(d[to], to));
+            }
+        }
+    }
+
+    if (d[s2] == INF) {
+        output << "no";
+    } else {
+        output << d[s2];
+    }
+    input.close();
+    output.close();
+    return 0;
+}
+
+2
+#include <unordered_map> 
+#include <iostream> 
+#include <vector> 
+#include <set> 
+ 
+const int INF = 1e9; 
+ 
+void dijkstraPath(std::unordered_map <int, std::vector<std::pair<int, int>>>& graph, std::vector<unsigned int> &dist, std::vector<int> &from, int start, int finish) 
+{ 
+ dist[start] = 0; 
+ 
+ std::set<std::pair<uint16_t, uint16_t>> q; 
+ q.insert({ dist[start], start }); 
+ 
+ while (!q.empty()) 
+ { 
+  uint16_t nearest = q.begin()->second; 
+  q.erase(q.begin()); 
+ 
+  for (auto& edge : graph[nearest]) 
+   if (dist[edge.first] > dist[nearest] + edge.second) 
+   { 
+    q.erase({ dist[edge.first], edge.first }); 
+    dist[edge.first] = dist[nearest] + edge.second; 
+    from[edge.first] = nearest; 
+    q.insert({ dist[edge.first], edge.first }); 
+   } 
+ } 
+} 
+ 
+void dijkstra(std::unordered_map <int, std::vector<std::pair<int, int>>>& graph, std::vector<unsigned int>& dist, int start, int finish) 
+{ 
+ dist[start] = 0; 
+ 
+ std::set<std::pair<uint16_t, uint16_t>> q; 
+ q.insert({ dist[start], start }); 
+ 
+ while (!q.empty()) 
+ { 
+  uint16_t nearest = q.begin()->second; 
+  q.erase(q.begin()); 
+ 
+  for (auto& edge : graph[nearest]) 
+   if (dist[edge.first] > dist[nearest] + edge.second) 
+   { 
+    q.erase({ dist[edge.first], edge.first }); 
+    dist[edge.first] = dist[nearest] + edge.second; 
+    q.insert({ dist[edge.first], edge.first }); 
+   } 
+ } 
+} 
+ 
+int main() 
+{ 
+ uint16_t n, m, p, k; 
+ std::cin >> n >> m >> p >> k; 
+ 
+ 
+ std::unordered_map <int, std::vector<std::pair<int, int>>> graph; 
+ for (uint16_t i = 0; i < m; i++) 
+ { 
+  int a, b, weight; 
+  std::cin >> a >> b >> weight; 
+  a--; b--; 
+  graph[a].push_back({ b, weight }); 
+  graph[b].push_back({ a, weight }); 
+ } 
+ 
+ std::unordered_map <uint16_t, std::pair<std::vector<unsigned int>, std::vector<int>>> cash; 
+ for (uint16_t i = 0; i < p; i++) 
+ { 
+  uint16_t s, t; 
+  std::cin >> s >> t; 
+  s--; t--; 
+  if (cash[s].first.empty()) 
+  { 
+   std::vector<unsigned int> dist(graph.size(), INF); 
+   std::vector<int> from(graph.size(), -1); 
+ 
+   dijkstraPath(graph, dist, from, s, t); 
+ 
+   std::vector<int> path; 
+   for (int v = t; v != -1; v = from[v]) 
+    path.push_back(v); 
+ 
+   std::cout << dist[t] << " " << path.size() << " "; 
+   for (int j = path.size() - 1; j >= 0; j--) 
+    std::cout << (path[j]+1) << " "; 
+   std::cout << std::endl; 
+   cash[s] = {dist, from}; 
+  } 
+  else 
+  { 
+   std::vector<int> path; 
+   for (int v = t; v != -1; v = cash[s].second[v]) 
+    path.push_back(v); 
+ 
+   std::cout << cash[s].first[t] << " " << path.size() << " "; 
+   for (int j = path.size() - 1; j >= 0; j--) 
+    std::cout << (path[j]+1) << " "; 
+   std::cout << std::endl; 
+  } 
+ } 
+ 
+ for (int i = 0; i < k; i++) 
+ { 
+  uint16_t s, t; 
+  std::cin >> s >> t; 
+  s--; t--; 
+  if (cash[s].first.empty()) 
+  { 
+   std::vector<unsigned int> dist(graph.size(), INF); 
+   std::vector<int> from(1); 
+   dijkstra(graph, dist, s, t); 
+ 
+   std::cout << dist[t] << std::endl; 
+   cash[s] = { dist, from }; 
+  } 
+  else 
+   std::cout << cash[s].first[t] << std::endl; 
+ } 
+}
+3
+#include <bits/stdc++.h>
+using namespace std;
+
+const int my_infinity = 2147400000;
+
+
+int main() {
+	
+  ifstream input("input.txt");
+  ofstream output("output.txt");
+  int n;
+  input >> n;
+
+  char temp = 0;
+
+	int **w = new int*[n];
+	for(int i=0;i < n;i++){
+		w[i]=new int[n];
+	}
+	
+
+	for(int i=0;i<n;i++){
+		for(int j=0;j<n;j++){
+      input >> temp; 
+      if(temp == '1'){
+        w[i][j] = 1;
+      }
+      else {
+        w[i][j] = 0;
+      }
+			
+		}
+	}
+
+	for(int i=0;i<n;i++){
+      w[i][i]=1;
+	}
+	
+	for(int k = 0; k < n; k++){
+		for(int i = 0; i < n; i++){
+	    for(int j = 0; j < n; j++){
+       	w[i][j] = w[i][j] || (w[i][k] && w[k][j]);
+      }
+    }
+  }
+
+
+	
+	for(int i=0;i<n;i++){
+		for(int j=0;j<n;j++){
+      output << w[i][j];
+		}
+    output << endl;
+	}
+	
+      input.close();
+      output.close();
+	return 0;
+}
+4
+#include <bits/stdc++.h>
+using namespace std;
+
+const int my_infinity = 1000000000;
+
+struct edge{
+  int a;
+  int b;
+  int cost;
+};
+
+
+int main() {
+	
+  ifstream input("input.txt");
+  ofstream output("output.txt");
+  int n, m, k;
+  input >> n >> m >> k;
+  int friends[50] = {};
+  for(int i = 0; i < k; i++){
+    input >> friends[i];
+		friends[i]--;
+  }
+  char temp = 0;
+	int **w = new int*[n];
+	for(int i=0;i < n;i++){
+		w[i]=new int[n];
+	}
+	vector<int> p (n, -1);
+	for(int i = 0;i < n;i++){
+		for(int j = 0;j < n;j++){
+			w[i][j] = my_infinity;
+		}
+	}
+  int s, f, weight;
+  vector<edge> e;
+    for(int i=0;i < m; i++){
+		input >> s >> f >> weight;
+		s--;
+		f--;
+		e.push_back({s,f,weight});
+	}
+	vector<int> d(n,my_infinity);
+	d[0] = 0;
+	for(;;){
+		bool any = false;
+		for(int j =0; j<m; j++){
+			if(d[e[j].a] < my_infinity){
+				if(d[e[j].a]+e[j].cost < d[e[j].b]){
+					d[e[j].b] = d[e[j].a]+e[j].cost;
+					p[e[j].b] = e[j].a;
+					any = true;
+				}
+			}
+		}
+		if (!any)  break;
+	}
+	for(int i = 0; i < k; i++){
+    output << d[friends[i]] << " ";
+    stack<int> path;
+		int v = friends[i];
+		while(v != -1){
+			path.push(v);
+			v = p[v];
+		}
+		output << path.size() <<" ";
+		while(!path.empty()){
+			output << path.top() + 1 <<" ";
+			path.pop();
+		}
+		output << endl;
+  }
+      input.close();
+      output.close();
+	return 0;
+}
+5
+#include <bits/stdc++.h>
+using namespace std;
+
+const int my_infinity = 2147400000;
+
+int find_dist(int **w,int n,int start,int finish,int* D,int* visited,int *prev){
+	
+	for(int i=0;i<n;i++)
+	{
+			D[i]=w[start][i];
+			visited[i]=0;
+		if(w[start][i]!=my_infinity){
+			prev[i]=start;
+		}else{
+			prev[i]=-1;
+		}
+	}
+
+	
+	D[start]=0;
+
+	int index=0,u=0;
+	for (int i=0;i<n;i++)
+	{
+			int min=my_infinity;
+			for (int j=0;j<n;j++)
+			{
+					if (!visited[j] && D[j]<min)
+					{
+							min=D[j]; 
+							index=j;
+					}
+			}
+			u=index;
+			visited[u]=1;
+			for(int j=0;j<n;j++)
+			{
+					if (!visited[j] && w[u][j]!=my_infinity && D[u]!=my_infinity && (D[u]+w[u][j]<D[j]))
+					{
+							D[j]=D[u]+w[u][j];
+							prev[j] = u;
+					}
+			}
+	}
+	return D[finish];
+}
+
+
+void find_path(int **w,int n,int start,int finish,int *D,int *visited,int *prev, ofstream &output){
+    int dist =  find_dist(w,n,start,finish,D,visited,prev);
+    if(dist == my_infinity){
+        output << "NO" << endl;
+        return;
+    }
+    output << "YES " << dist <<" ";
+    stack<int> path;
+    int v = finish;
+    path.push(v);
+    while(v != start){
+        v = prev[v];
+        path.push(v);
+    }
+    output << path.size() << " ";
+    while(!path.empty()){
+        if(path.size()>1){
+            output << path.top()+1 << " ";
+        }
+        else{
+            output << path.top()+1;
+        }
+        path.pop();
+    }
+    output<<endl;
+}
+
+
+
+
+
+int main() {
+  ifstream input("input.txt");
+  ofstream output("output.txt");
+  int n, m, k;
+  input >> n >> m >> k;
+  pair <int, int> queries[20];
+  for(int i = 0; i < k; i++){
+    int temp_1, temp_2;
+    input >> temp_1 >> temp_2;
+		temp_1--;
+		temp_2--;
+		queries[i] = {temp_1,temp_2};
+  }
+
+	int **w = new int*[n];
+	for(int i=0;i<n;i++){
+		w[i]=new int[n];
+	}
+
+	for(int i=0;i<n;i++){
+		for(int j=0;j<n;j++){
+			w[i][j] = my_infinity;
+		}
+	}
+	
+	for(int i = 0; i < m; i++){
+    int v1,v2,weight;
+    input >> v1 >> v2 >> weight;
+    v1--;
+    v2--;
+
+		
+    if(weight < w[v1][v2]){
+      w[v1][v2] = weight;
+      w[v2][v1] = weight;
+    }
+  }
+	
+	int *D = new int[n]; 
+	int *visited = new int[n]; 
+	int *prev = new int[n];
+
+	
+	for(int i = 0; i < k; i++){
+    int start, finish;
+		start = queries[i].first;
+		finish = queries[i].second;
+
+		for(int j=0;j<n;j++){
+			D[i]=my_infinity;
+		}
+		
+    find_path(w, n, start, finish,D,visited,prev,output);
+  }
+      input.close();
+      output.close();
+	return 0;
+}
+6
+#include <bits/stdc++.h>
+using namespace std;
+
+const int my_infinity = 2147400000;
+
+int find_dist(int **w,int n,int start,int finish,int* D,int* visited,int *prev){
+	
+	for(int i=0;i<n;i++)
+	{
+			D[i]=w[start][i];
+			visited[i]=0;
+		if(w[start][i]!=my_infinity){
+			prev[i]=start;
+		}else{
+			prev[i]=-1;
+		}
+	}
+
+	
+	D[start]=0;
+
+	int index=0,u=0;
+	for (int i=0;i<n;i++)
+	{
+			int min=my_infinity;
+			for (int j=0;j<n;j++)
+			{
+					if (!visited[j] && D[j]<min)
+					{
+							min=D[j]; 
+							index=j;
+					}
+			}
+			u=index;
+			visited[u]=1;
+			for(int j=0;j<n;j++)
+			{
+					if (!visited[j] && w[u][j]!=my_infinity && D[u]!=my_infinity && (D[u]+w[u][j]<D[j]))
+					{
+							D[j]=D[u]+w[u][j];
+							prev[j] = u;
+					}
+			}
+	}
+	return D[finish];
+}
+
+struct p{
+  int x;
+  int y;
+};
+
+inline int area (p a, p b, p c) {
+	return (b.x - a.x) * (c.y - a.y) - (b.y - a.y) * (c.x - a.x);
+}
+ 
+inline bool intersect_1 (int a, int b, int c, int d) {
+	if (a > b)  swap (a, b);
+	if (c > d)  swap (c, d);
+	return max(a,c) <= min(b,d);
+}
+ 
+bool intersect (p a, p b, p c, p d) {
+	return intersect_1 (a.x, b.x, c.x, d.x)
+		&& intersect_1 (a.y, b.y, c.y, d.y)
+		&& area(a,b,c) * area(a,b,d) <= 0
+		&& area(c,d,a) * area(c,d,b) <= 0;
+}
+
+
+
+int main() {
+  ifstream input("input.txt");
+  ofstream output("output.txt");
+	while (true){
+		int n;
+		input >> n;
+
+		if(n==0){
+			break;
+		}
+	
+	  pair <p, p> all_lines[14];
+		
+		int **w = new int*[n];
+		for(int i=0;i<n;i++){
+			w[i]=new int[n];
+		}
+	  
+		for(int i=0;i<n;i++){
+			for(int j=0;j<n;j++){
+				w[i][j] = my_infinity;
+			}
+		}
+	
+	  for(int i = 0; i < n; i++){
+	    int temp_1, temp_2, temp_3, temp_4;
+	    input >> temp_1 >> temp_2 >> temp_3 >> temp_4;
+			temp_1--;
+			temp_2--;
+	    temp_3--;
+	    temp_4--;
+			all_lines[i] = { {temp_1, temp_2},{temp_3, temp_4} };
+			w[i][i]=1;
+			for(int j=0; j<i; j++){
+				if(intersect(all_lines[i].first, all_lines[i].second, all_lines[j].first, all_lines[j].second)){
+	        w[i][j] = 1;
+	        w[j][i] = 1;
+	      }
+			}
+	  }
+		
+		int *D = new int[n]; 
+		int *visited = new int[n]; 
+		int *prev = new int[n];
+	
+		while(true){
+	  	int t1, t2;
+	    input >> t1 >> t2;
+	    if(t1 == 0 && t2 == 0){
+	      break;
+	    }
+			t1--;
+			t2--;
+	
+			for(int i=0; i < n; i++){
+				D[i]=my_infinity;
+			}
+	
+			int dist =  find_dist(w,n,t1,t2,D,visited,prev);
+			if(dist != my_infinity){
+				output <<"CONNECTED"<< endl;
+			}else{
+				output <<"NOT CONNECTED"<< endl;
+			}
+		}
+	}
+      input.close();
+      output.close();
+	return 0;
+}

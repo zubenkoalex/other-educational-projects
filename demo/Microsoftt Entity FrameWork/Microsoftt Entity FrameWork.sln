@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoftt Entity FrameWork", "Microsoftt Entity FrameWork\Microsoftt Entity FrameWork.csproj", "{BE0FC601-CA75-4648-931B-64253EE907C2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BE0FC601-CA75-4648-931B-64253EE907C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE0FC601-CA75-4648-931B-64253EE907C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE0FC601-CA75-4648-931B-64253EE907C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE0FC601-CA75-4648-931B-64253EE907C2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2CBB9B11-FF54-43DF-AAEE-E58425EAD72A}
+	EndGlobalSection
+EndGlobal

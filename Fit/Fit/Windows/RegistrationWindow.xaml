@@ -1,0 +1,20 @@
+﻿<Window x:Class="Fit.Windows.RegistrationWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        Title="Регистрация"
+        Height="400"
+        Width="400"
+        WindowStartupLocation="CenterScreen">
+    <Grid>
+        <StackPanel Margin="24" VerticalAlignment="Center">
+            <Label>Логин</Label>
+            <TextBox Margin="0 10"/>
+            <Label>Пароль</Label>
+            <PasswordBox x:Name="PassRegBox" Margin="0 10"/>
+            <Label>Подтверждение пароля</Label>
+            <PasswordBox x:Name="ConfirmPassBox" Margin="0 10 0 20"/>
+            <Button x:Name="RegButton" Content="Зарегистрироваться" Command="{Binding RegisterCommand}"/>
+        </StackPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,357 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\laba4\\laba4\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|solutionrelative:laba4\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\laba4\\laba4\\view\\authorization\\registrationwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|solutionrelative:laba4\\view\\authorization\\registrationwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\laba4\\laba4\\view\\authorization\\authorizationwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|solutionrelative:laba4\\view\\authorization\\authorizationwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\laba4\\laba4\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|solutionrelative:laba4\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\laba4\\laba4\\view\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|solutionrelative:laba4\\view\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\laba4\\laba4\\view\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|solutionrelative:laba4\\view\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\laba4\\laba4\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|solutionrelative:laba4\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\laba4\\laba4\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|solutionrelative:laba4\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\laba4\\laba4\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|solutionrelative:laba4\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\laba4\\laba4\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|solutionrelative:laba4\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\laba4\\laba4\\view\\authorization\\registrationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|solutionrelative:laba4\\view\\authorization\\registrationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\laba4\\laba4\\view\\authorization\\authorizationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|solutionrelative:laba4\\view\\authorization\\authorizationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\laba4\\laba4\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|solutionrelative:laba4\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\laba4\\laba4\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|solutionrelative:laba4\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\laba4\\laba4\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|solutionrelative:laba4\\models\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\laba4\\laba4\\models\\carmark.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|solutionrelative:laba4\\models\\carmark.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\laba4\\laba4\\models\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|solutionrelative:laba4\\models\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\laba4\\laba4\\models\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|solutionrelative:laba4\\models\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\laba4\\laba4\\models\\mechanicservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|solutionrelative:laba4\\models\\mechanicservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\laba4\\laba4\\models\\mechanic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|solutionrelative:laba4\\models\\mechanic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\laba4\\laba4\\models\\completedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF8CFD32-6983-4F87-8B8A-8E7EBCE9D29C}|Laba4\\Laba4.csproj|solutionrelative:laba4\\models\\completedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Laba4\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\AssemblyInfo.cs",
+              "RelativeToolTip": "Laba4\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T12:20:20.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegistrationWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\View\\Authorization\\RegistrationWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Laba4\\View\\Authorization\\RegistrationWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\View\\Authorization\\RegistrationWindow.xaml.cs",
+              "RelativeToolTip": "Laba4\\View\\Authorization\\RegistrationWindow.xaml.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAYwCoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T16:00:15.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationContext.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\Data\\ApplicationContext.cs",
+              "RelativeDocumentMoniker": "Laba4\\Data\\ApplicationContext.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\Data\\ApplicationContext.cs",
+              "RelativeToolTip": "Laba4\\Data\\ApplicationContext.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAqwBgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T15:30:13.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\View\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Laba4\\View\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\View\\MainWindow.xaml",
+              "RelativeToolTip": "Laba4\\View\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-23T16:21:26.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\Models\\Admin.cs",
+              "RelativeDocumentMoniker": "Laba4\\Models\\Admin.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\Models\\Admin.cs",
+              "RelativeToolTip": "Laba4\\Models\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T15:31:52.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthorizationWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\View\\Authorization\\AuthorizationWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Laba4\\View\\Authorization\\AuthorizationWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\View\\Authorization\\AuthorizationWindow.xaml.cs",
+              "RelativeToolTip": "Laba4\\View\\Authorization\\AuthorizationWindow.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T16:00:57.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthorizationWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\View\\Authorization\\AuthorizationWindow.xaml",
+              "RelativeDocumentMoniker": "Laba4\\View\\Authorization\\AuthorizationWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\View\\Authorization\\AuthorizationWindow.xaml",
+              "RelativeToolTip": "Laba4\\View\\Authorization\\AuthorizationWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-23T15:56:06.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\View\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Laba4\\View\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\View\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Laba4\\View\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAACAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T16:21:29.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegistrationWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\View\\Authorization\\RegistrationWindow.xaml",
+              "RelativeDocumentMoniker": "Laba4\\View\\Authorization\\RegistrationWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\View\\Authorization\\RegistrationWindow.xaml",
+              "RelativeToolTip": "Laba4\\View\\Authorization\\RegistrationWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-23T15:56:49.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "Laba4\\Models\\Client.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\Models\\Client.cs",
+              "RelativeToolTip": "Laba4\\Models\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T15:32:04.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Laba4\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\Models\\User.cs",
+              "RelativeToolTip": "Laba4\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T15:32:57.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "Laba4\\Models\\Role.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\Models\\Role.cs",
+              "RelativeToolTip": "Laba4\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T15:32:43.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Mechanic.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\Models\\Mechanic.cs",
+              "RelativeDocumentMoniker": "Laba4\\Models\\Mechanic.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\Models\\Mechanic.cs",
+              "RelativeToolTip": "Laba4\\Models\\Mechanic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T15:32:12.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Service.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\Models\\Service.cs",
+              "RelativeDocumentMoniker": "Laba4\\Models\\Service.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\Models\\Service.cs",
+              "RelativeToolTip": "Laba4\\Models\\Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T15:32:50.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MechanicServices.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\Models\\MechanicServices.cs",
+              "RelativeDocumentMoniker": "Laba4\\Models\\MechanicServices.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\Models\\MechanicServices.cs",
+              "RelativeToolTip": "Laba4\\Models\\MechanicServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T15:32:23.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\App.xaml",
+              "RelativeDocumentMoniker": "Laba4\\App.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\App.xaml",
+              "RelativeToolTip": "Laba4\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-23T15:55:06.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Laba4\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\App.xaml.cs",
+              "RelativeToolTip": "Laba4\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T16:49:20.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CompletedService.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\Models\\CompletedService.cs",
+              "RelativeDocumentMoniker": "Laba4\\Models\\CompletedService.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\Models\\CompletedService.cs",
+              "RelativeToolTip": "Laba4\\Models\\CompletedService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T15:32:08.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CarMark.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\Models\\CarMark.cs",
+              "RelativeDocumentMoniker": "Laba4\\Models\\CarMark.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\Models\\CarMark.cs",
+              "RelativeToolTip": "Laba4\\Models\\CarMark.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T15:31:59.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\Models\\Car.cs",
+              "RelativeDocumentMoniker": "Laba4\\Models\\Car.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\Models\\Car.cs",
+              "RelativeToolTip": "Laba4\\Models\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T15:31:44.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Orders.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\Models\\Orders.cs",
+              "RelativeDocumentMoniker": "Laba4\\Models\\Orders.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0447\u0435\u0431\u0430\\Laba4\\Laba4\\Models\\Orders.cs",
+              "RelativeToolTip": "Laba4\\Models\\Orders.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T15:32:36.368Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

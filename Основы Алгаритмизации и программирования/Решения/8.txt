@@ -1,0 +1,142 @@
+1
+#include <iostream>
+#include <vector>
+
+using namespace std;
+
+void shellSort(vector<int>& arr) 
+{
+    int n = arr.size();
+
+    for (int step = n / 2; step > 0; step /= 2)
+    {
+        for (int i = step; i < n; i++)
+        {
+            int temp = arr[i];
+            int j;
+
+            for (j = i; j >= step && arr[j - step] > temp; j -= step) 
+            {
+                arr[j] = arr[j - step];
+            }
+
+            arr[j] = temp;
+        }
+    }
+}
+
+int main()
+{
+    int N;
+    cin >> N;
+
+    vector<int> mas(N);
+    for (int i = 0; i < N; i++) 
+    {
+        cin >> mas[i];
+    }
+
+    shellSort(mas);
+
+    for (int i = 0; i < N; i++) 
+    {
+        cout << mas[i] << " ";
+    }
+
+    return 0;
+}
+2
+#include <iostream>
+
+using namespace std;
+
+void pyr_create(int arr[], int n, int i)
+{
+    int max = i;
+    int left = 2 * i + 1;
+    int right = 2 * i + 2;
+
+    if (left < n && arr[left] > arr[max])
+        max = left;
+    if (right < n && arr[right] > arr[max])
+        max = right;
+    if (max != i) {
+        swap(arr[i], arr[max]);
+        pyr_create(arr, n, max);
+    }
+}
+
+void pyr_sort(int arr[], int n) 
+{
+    for (int i = n / 2 - 1; i >= 0; i--)
+        pyr_create(arr, n, i);
+    for (int i = n - 1; i >= 0; i--)
+    {
+        swap(arr[0], arr[i]);
+        pyr_create(arr, i, 0);
+    }
+}
+
+int main()
+{
+    int n;
+    cin >> n;
+    int* mas = new int[n];
+    for (int i = 0; i < n; i++)
+    {
+        cin >> mas[i];
+    }
+    pyr_sort(mas, n);
+    for (int i = 0; i < n; i++)
+        cout << mas[i] << " ";
+    return 0;
+}
+3
+#include <iostream>
+using namespace std;
+
+int razdel(int mas[], int min, int max) 
+{
+    int sterj = mas[max];
+    int i = (min - 1); 
+
+    for (int j = min; j <= max - 1; j++)
+    {
+        if (mas[j] <= sterj) 
+        {
+            i++; 
+            swap(mas[i], mas[j]);
+        }
+    }
+    swap(mas[i + 1], mas[max]);
+    return (i + 1);
+}
+
+void quickSort(int mas[], int min, int max) 
+{
+    if (min < max)
+    {
+        int razdelind = razdel(mas, min, max);
+
+        quickSort(mas, min, razdelind - 1);
+        quickSort(mas, razdelind + 1, max);
+    }
+}
+
+int main() 
+{
+    int N;
+    cin >> N;
+
+    int* mas = new int[N];
+
+    for (int i = 0; i < N; i++)
+        cin >> mas[i];
+
+    quickSort(mas, 0, N - 1);
+
+    for (int i = 0; i < N; i++)
+        cout << mas[i] << " ";
+
+    return 0;
+}

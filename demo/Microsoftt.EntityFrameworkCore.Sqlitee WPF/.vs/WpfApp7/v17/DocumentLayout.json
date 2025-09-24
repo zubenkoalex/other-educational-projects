@@ -1,0 +1,365 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\microsoftt.entityframeworkcore.sqlitee wpf\\wpfapp7\\view\\adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|solutionrelative:wpfapp7\\view\\adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\microsoftt.entityframeworkcore.sqlitee wpf\\wpfapp7\\view\\adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|solutionrelative:wpfapp7\\view\\adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\microsoftt.entityframeworkcore.sqlitee wpf\\wpfapp7\\view\\addrequestwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|solutionrelative:wpfapp7\\view\\addrequestwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\microsoftt.entityframeworkcore.sqlitee wpf\\wpfapp7\\view\\addrequestwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|solutionrelative:wpfapp7\\view\\addrequestwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\microsoftt.entityframeworkcore.sqlitee wpf\\wpfapp7\\view\\addusertorequestwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|solutionrelative:wpfapp7\\view\\addusertorequestwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\microsoftt.entityframeworkcore.sqlitee wpf\\wpfapp7\\view\\authorization\\authorizationwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|solutionrelative:wpfapp7\\view\\authorization\\authorizationwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\microsoftt.entityframeworkcore.sqlitee wpf\\wpfapp7\\view\\authorization\\registrationwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|solutionrelative:wpfapp7\\view\\authorization\\registrationwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\microsoftt.entityframeworkcore.sqlitee wpf\\wpfapp7\\view\\authorization\\registrationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|solutionrelative:wpfapp7\\view\\authorization\\registrationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\microsoftt.entityframeworkcore.sqlitee wpf\\wpfapp7\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|solutionrelative:wpfapp7\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\microsoftt.entityframeworkcore.sqlitee wpf\\wpfapp7\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|solutionrelative:wpfapp7\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\microsoftt.entityframeworkcore.sqlitee wpf\\wpfapp7\\view\\authorization\\authorizationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|solutionrelative:wpfapp7\\view\\authorization\\authorizationwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\microsoftt.entityframeworkcore.sqlitee wpf\\wpfapp7\\view\\userwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|solutionrelative:wpfapp7\\view\\userwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\microsoftt.entityframeworkcore.sqlitee wpf\\wpfapp7\\view\\userwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|solutionrelative:wpfapp7\\view\\userwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\microsoftt.entityframeworkcore.sqlitee wpf\\wpfapp7\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|solutionrelative:wpfapp7\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\microsoftt.entityframeworkcore.sqlitee wpf\\wpfapp7\\model\\request.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|solutionrelative:wpfapp7\\model\\request.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\microsoftt.entityframeworkcore.sqlitee wpf\\wpfapp7\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|solutionrelative:wpfapp7\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\microsoftt.entityframeworkcore.sqlitee wpf\\wpfapp7\\view\\addusertorequestwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|solutionrelative:wpfapp7\\view\\addusertorequestwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\microsoftt.entityframeworkcore.sqlitee wpf\\wpfapp7\\model\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|solutionrelative:wpfapp7\\model\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\microsoftt.entityframeworkcore.sqlitee wpf\\wpfapp7\\view\\editrequestwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|solutionrelative:wpfapp7\\view\\editrequestwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\microsoftt.entityframeworkcore.sqlitee wpf\\wpfapp7\\view\\editrequestwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|solutionrelative:wpfapp7\\view\\editrequestwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\microsoftt.entityframeworkcore.sqlitee wpf\\wpfapp7\\model\\enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|solutionrelative:wpfapp7\\model\\enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|c:\\users\\\u0430\u043B\u0435\u043A\u0441\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\microsoftt.entityframeworkcore.sqlitee wpf\\wpfapp7\\wpfapp7.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B5D7F8A8-C6D5-406D-B07E-4B93188880DD}|WpfApp7\\WpfApp7.csproj|solutionrelative:wpfapp7\\wpfapp7.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\AdminWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp7\\View\\AdminWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\AdminWindow.xaml",
+              "RelativeToolTip": "WpfApp7\\View\\AdminWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-22T08:03:35.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\AdminWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp7\\View\\AdminWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\AdminWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp7\\View\\AdminWindow.xaml.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAswDAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T11:13:27.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddUserToRequestWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\AddUserToRequestWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp7\\View\\AddUserToRequestWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\AddUserToRequestWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp7\\View\\AddUserToRequestWindow.xaml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA9wBoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T15:45:46.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddRequestWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\AddRequestWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp7\\View\\AddRequestWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\AddRequestWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp7\\View\\AddRequestWindow.xaml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA2wC0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T14:03:13.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddRequestWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\AddRequestWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp7\\View\\AddRequestWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\AddRequestWindow.xaml",
+              "RelativeToolTip": "WpfApp7\\View\\AddRequestWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-22T13:58:01.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthorizationWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\Authorization\\AuthorizationWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp7\\View\\Authorization\\AuthorizationWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\Authorization\\AuthorizationWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp7\\View\\Authorization\\AuthorizationWindow.xaml.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T10:40:44.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegistrationWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\Authorization\\RegistrationWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp7\\View\\Authorization\\RegistrationWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\Authorization\\RegistrationWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp7\\View\\Authorization\\RegistrationWindow.xaml.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAYwD0AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T11:19:48.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegistrationWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\Authorization\\RegistrationWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp7\\View\\Authorization\\RegistrationWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\Authorization\\RegistrationWindow.xaml",
+              "RelativeToolTip": "WpfApp7\\View\\Authorization\\RegistrationWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-22T08:03:19.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\App.xaml",
+              "RelativeDocumentMoniker": "WpfApp7\\App.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\App.xaml",
+              "RelativeToolTip": "WpfApp7\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-22T10:40:21.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\App.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp7\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\App.xaml.cs",
+              "RelativeToolTip": "WpfApp7\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T10:02:48.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthorizationWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\Authorization\\AuthorizationWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp7\\View\\Authorization\\AuthorizationWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\Authorization\\AuthorizationWindow.xaml",
+              "RelativeToolTip": "WpfApp7\\View\\Authorization\\AuthorizationWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-22T08:03:06.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\UserWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp7\\View\\UserWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\UserWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp7\\View\\UserWindow.xaml.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAgwIIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T11:15:29.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\UserWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp7\\View\\UserWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\UserWindow.xaml",
+              "RelativeToolTip": "WpfApp7\\View\\UserWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-22T08:03:45.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApplicationContext.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\Data\\ApplicationContext.cs",
+              "RelativeDocumentMoniker": "WpfApp7\\Data\\ApplicationContext.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\Data\\ApplicationContext.cs",
+              "RelativeToolTip": "WpfApp7\\Data\\ApplicationContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAkwBEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T07:59:32.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Request.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\Model\\Request.cs",
+              "RelativeDocumentMoniker": "WpfApp7\\Model\\Request.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\Model\\Request.cs",
+              "RelativeToolTip": "WpfApp7\\Model\\Request.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T08:40:12.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EditRequestWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\EditRequestWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp7\\View\\EditRequestWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\EditRequestWindow.xaml",
+              "RelativeToolTip": "WpfApp7\\View\\EditRequestWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-22T14:28:14.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\Model\\User.cs",
+              "RelativeDocumentMoniker": "WpfApp7\\Model\\User.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\Model\\User.cs",
+              "RelativeToolTip": "WpfApp7\\Model\\User.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwBIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T08:39:49.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AddUserToRequestWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\AddUserToRequestWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp7\\View\\AddUserToRequestWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\AddUserToRequestWindow.xaml",
+              "RelativeToolTip": "WpfApp7\\View\\AddUserToRequestWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-22T15:45:40.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EditRequestWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\EditRequestWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp7\\View\\EditRequestWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\View\\EditRequestWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp7\\View\\EditRequestWindow.xaml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAswCwAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T14:30:40.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\Model\\Role.cs",
+              "RelativeDocumentMoniker": "WpfApp7\\Model\\Role.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\Model\\Role.cs",
+              "RelativeToolTip": "WpfApp7\\Model\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T08:40:01.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Enum.cs",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\Model\\Enum.cs",
+              "RelativeDocumentMoniker": "WpfApp7\\Model\\Enum.cs",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\Model\\Enum.cs",
+              "RelativeToolTip": "WpfApp7\\Model\\Enum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-22T08:40:23.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "WpfApp7.csproj",
+              "DocumentMoniker": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\WpfApp7.csproj",
+              "RelativeDocumentMoniker": "WpfApp7\\WpfApp7.csproj",
+              "ToolTip": "C:\\Users\\\u0410\u043B\u0435\u043A\u0441\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\Microsoftt.EntityFrameworkCore.Sqlitee WPF\\WpfApp7\\WpfApp7.csproj",
+              "RelativeToolTip": "WpfApp7\\WpfApp7.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-22T07:58:44.888Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

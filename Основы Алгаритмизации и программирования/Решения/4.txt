@@ -1,0 +1,159 @@
+1
+#include <iostream>
+using namespace std;
+
+int get_bit(unsigned long n, int bit)
+{
+    long unsigned mask = 1 << bit;
+    return !!(mask & n);
+}
+
+int calulate(int digit) 
+{
+    int min = 0;
+    int max = 0;
+
+    for (int i = 0; i < 32; i++) 
+    {
+        if (get_bit(digit, i)) 
+        {
+            min++;
+            if (min > max) 
+            {
+                max = min;
+            }
+        }
+        else 
+        {
+            min = 0;
+        }
+    }
+    return max;
+}
+
+int main() 
+{
+    int digit;
+    cin >> digit;
+    cout << calulate(digit);
+    return 0;
+}
+2
+#include <iostream>
+using namespace std;
+
+int get(unsigned long n, int bit) 
+{
+    long unsigned mk = 1 << bit;
+    return !!(mk & n);
+}
+
+int reverse(int n) 
+{
+    long unsigned mk = 0;
+    for (int i = 0; i < 32; i++) 
+    {
+        mk |= (get(n, i) << (31 - i));
+    }
+    return mk;
+}
+
+void output(int n) 
+{
+    for (int i = 0; i < 32; i++) 
+    {
+        cout << get(n, i);
+    }
+}
+
+int main() 
+{
+    int n, n1;
+    cin >> n;
+    n1 = n;
+
+    n = reverse(n);
+    output(n);
+
+    cout << "\n";
+    cout << n << "\n";
+    output(n1);
+    return 0;
+}
+5
+#define _CRT_SECURE_NO_WARNINGS
+#include <iostream>
+#define SIZE_ARRAY 100
+#define SIZE_T 32
+#define MASK 2147483648
+
+typedef int bitword;
+
+void bitsetZero(bitword* arr, int num) 
+{
+    bitword mask = 0;
+    for (int i = 0; i <= num / SIZE_T; i++) 
+    {
+        arr[i] = mask;
+    }
+}
+
+void bitsetSet(bitword* arr, int idx, int newval) 
+{
+    bitword mask;
+    if (newval == 0) 
+    {
+        mask = ~(MASK >> (idx % SIZE_T));
+        arr[idx / SIZE_T] &= mask;
+    }
+    else 
+    {
+        mask = (MASK >> (idx % SIZE_T));
+        arr[idx / SIZE_T] |= mask;
+    }
+}
+
+void output(bitword* arr, int n) 
+{
+    for (int i = 0; i < n; i++) 
+    {
+        printf("%d ", arr[i]);
+    }
+}
+
+void input_arr(bitword* arr, int n) 
+{
+    for (int i = 0; i < n; i++) 
+    {
+        scanf("%d", &arr[i]);
+    }
+}
+
+void work_in_arr(bitword* arr, int m) 
+{
+    int bit, num_bit;
+    for (int i = 0; i < m; i++) 
+    {
+        scanf("%d %d", &bit, &num_bit);
+        bitsetSet(arr, num_bit, bit);
+    }
+}
+
+int main() 
+{
+    int n, m;
+    scanf("%d %d", &n, &m);
+
+    bitword* arr = NULL;
+    arr = (bitword*)calloc(SIZE_ARRAY, sizeof(bitword));
+    int len_arr_out = 0;
+    
+    if (arr) 
+    {
+        bitsetZero(arr, SIZE_ARRAY);
+        input_arr(arr, n);
+        work_in_arr(arr, m);
+        output(arr, n);
+    }
+    return 0;
+}

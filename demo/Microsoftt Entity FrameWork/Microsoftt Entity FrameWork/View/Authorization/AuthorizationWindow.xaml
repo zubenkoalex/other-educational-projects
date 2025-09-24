@@ -1,0 +1,23 @@
+﻿<Window x:Class="Microsoftt_Entity_FrameWork.View.Authorization.AuthorizationWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Microsoftt_Entity_FrameWork.View.Authorization"
+        mc:Ignorable="d"
+        Title="AuthorizationWindow" Height="300" Width="300" WindowStartupLocation="CenterScreen">
+    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+        <StackPanel Margin="15" Orientation="Horizontal">
+            <TextBox Name="LoginTextBox" MinWidth="120"/>
+            <Label Content="Логин"/>
+        </StackPanel>
+        <StackPanel Margin="15" Orientation="Horizontal">
+            <TextBox Name="PasswordTextBox" MinWidth="120"/>
+            <Label Content="Пароль"/>
+        </StackPanel>
+        <StackPanel Margin="15" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button Content="Войти" Margin="0 0 15 0" MinWidth="80" Click="Login_Button_Click"/>
+            <Button Content="Регистрация" Margin="0 0 15 0" MinWidth="80" Click="Registration_Button_Click"/>
+        </StackPanel>
+    </StackPanel>
+</Window>

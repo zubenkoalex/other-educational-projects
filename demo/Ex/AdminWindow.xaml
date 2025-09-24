@@ -1,0 +1,23 @@
+﻿<Window x:Class="Ex.AdminWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Ex"
+        mc:Ignorable="d"
+        Title="AdminWindow" Height="450" Width="800">
+    <Grid>
+        <Label Content="ОКНО АДМИНА" HorizontalAlignment="Center" Margin="0,10,0,0" VerticalAlignment="Top" FontSize="26"/>
+        <DataGrid Name="InvDG" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="0,79,415,124"/>
+        <DataGrid Name="UserDG" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="400,79,0,124"/>
+        <Label Content="Пользователи" HorizontalAlignment="Left" Margin="566,45,0,0" VerticalAlignment="Top"/>
+        <Label Content="Инвентарь" HorizontalAlignment="Left" Margin="130,45,0,0" VerticalAlignment="Top"/>
+        <Button Name="GiveButton" Content="Выдать" HorizontalAlignment="Left" Margin="64,341,0,0" VerticalAlignment="Top" Width="101" Height="42" Click="GiveButton_Click"/>
+        <Button Name="TakeButton" Content="Списать" HorizontalAlignment="Left" Margin="182,341,0,0" VerticalAlignment="Top" Width="101" Height="42" Click="TakeButton_Click"/>
+        <Button Name="CreateButton" Content="Добавить инв" HorizontalAlignment="Left" Margin="299,341,0,0" VerticalAlignment="Top" Width="101" Height="42" Click="CreateButton_Click"/>
+        <Button Name="RedButton" Content="Редактировать" HorizontalAlignment="Left" Margin="417,341,0,0" VerticalAlignment="Top" Width="101" Height="42" Click="RedButton_Click"/>
+        <Button Name="DeleteButton" Content="Удалить" HorizontalAlignment="Left" Margin="537,341,0,0" VerticalAlignment="Top" Width="101" Height="42" Click="DeleteButton_Click"/>
+        <Button Name="UnLogButton" Content="Разлогиниться" HorizontalAlignment="Left" Margin="10,22,0,0" VerticalAlignment="Top" Width="104" Height="49" Click="UnLogButton_Click"/>
+
+    </Grid>
+</Window>

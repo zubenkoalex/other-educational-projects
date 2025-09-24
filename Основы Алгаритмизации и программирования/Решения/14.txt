@@ -1,0 +1,275 @@
+1
+# include <iostream> 
+# include<fstream> 
+using namespace std;
+
+class Node
+{
+public:
+    int data;
+    Node* next;
+public:
+    Node(int data)
+    {
+        this->data = data;
+        this->next = NULL;
+    }
+};
+
+class Map
+{
+    Node** arr;
+    const int multip = 13;
+    int max, size = 1;
+public:
+    Map(int s)
+    {
+        max = s;
+        arr = (Node**)calloc(s, sizeof(Node*));
+    }
+    unsigned int hash(int data)
+    {
+        unsigned int h = 0;
+        for (int i = 0; i < 4; i++)
+            h = h * multip + ((char*)&data)[i];
+        return h % max;
+    }
+    int add(int data)
+    {
+        bool flag = false;
+        unsigned int hs = hash(data);
+        Node* nd = arr[hs];
+        if (!nd)
+        {
+            arr[hs] = new Node(data);
+            flag = true;
+
+        }
+        if (!flag)
+        {
+            while (nd->next && nd->data != data)
+            {
+                nd = nd->next;
+            }
+            if (nd->data != data)
+            {
+                nd->next = new Node(data);
+                flag = true;
+
+            }
+
+        }
+        if (flag == false)
+        {
+            return -1;
+        }
+        else
+            return 0;
+    }
+
+};
+
+int main()
+{
+    int n, nums, j = 0;
+    Map m(200000);
+    ifstream file_in("input.bin", ios::binary);
+    file_in.read((char*)&n, 4);
+
+    int* arr = new int[n];
+    for (int i = 0; i < n; i++)
+    {
+        file_in.read((char*)&nums, 4);
+        if (m.add(nums) != -1)
+        {
+            arr[j] = nums;
+            j++;
+        }
+    }
+    ofstream file_out("output.bin", ios::binary);
+    file_out.write((char*)&j, 4);
+    for (int i = 0; i < j; i++)
+    {
+        file_out.write((char*)&arr[i], 4);
+    }
+}
+2
+# include <iostream> 
+# include<fstream> 
+# include <unordered_map> 
+using namespace std;
+
+uint64_t M;
+uint64_t a, b, c;
+uint64_t func(uint64_t s)
+{
+    return (s * s * a + s * b + c) % M;
+}
+
+int main()
+{
+    unordered_map<uint64_t, uint64_t> arr;
+    cin >> M;
+    cin >> a >> b >> c;
+    uint64_t state = 1, i = 0;
+
+    while (arr.find(state) == arr.end())
+    {
+        arr[state] = i++;
+        state = func(state);
+
+    }
+    cout << arr[state] << ' ' << i;
+
+}
+3
+# include <iostream> 
+# include<fstream> 
+# include <unordered_map> 
+using namespace std;
+
+class Node
+{
+public:
+    uint32_t key_h;
+    int data;
+    Node* next;
+public:
+    Node(uint32_t k, int data)
+    {
+        this->key_h = k;
+        this->data = data;
+        this->next = NULL;
+    }
+};
+
+class Map
+{
+    Node** arr;
+    const int multip = 31;
+    uint32_t max, size = 0;
+public:
+    Map(uint32_t s)
+    {
+        max = s;
+        arr = (Node**)calloc(s, sizeof(Node*));
+    }
+    uint32_t hash(uint32_t data)
+    {
+        return data >> 10;
+    }
+    int add(uint32_t key, uint32_t data)
+    {
+        bool flag = false;
+        uint32_t hs = hash(key);
+        Node* nd = arr[hs];
+        if (!nd)
+        {
+            arr[hs] = new Node(key, data);
+            flag = true;
+
+        }
+        if (!flag)
+        {
+            while (nd->next && nd->key_h != key)
+            {
+                nd = nd->next;
+            }
+            if (nd->key_h != key)
+            {
+                nd->next = new Node(key, data);
+                flag = true;
+
+            }
+
+        }
+        if (flag == false)
+        {
+            return -1;
+        }
+        else
+            return 0;
+    }
+    uint32_t get(uint32_t key)
+    {
+        Node* node = arr[hash(key)];
+        while (node != NULL)
+        {
+            if (node->key_h == key)
+            {
+                return node->data;
+            }
+        }
+    }
+};
+
+int main()
+{
+    Map ht(UINT32_MAX >> 10);
+    uint32_t i, t;
+    for (i = 1; i < 20000000; i++)
+    {
+        printf("eval %u", i);
+        printf("\n");
+        fflush(stdout);
+        scanf_s("%u", &t);
+        printf("\n");
+        fflush(stdout);
+        if (ht.add(t, i) == -1) break;
+    }
+    printf("answer %u %u", ht.get(t), i);
+
+}
+4
+#include <iostream> 
+#include <unordered_map> 
+
+using namespace std;
+
+typedef unsigned long long ull;
+
+const int MAX_N = 1e6 + 5;
+const int MAX_B = 1e6 + 5;
+
+int n, b, k;
+char s[MAX_N];
+ull p = 1, H[MAX_N], power[MAX_B];
+unordered_map<ull, int> colors;
+
+int main() 
+{
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    cin >> n >> b >> s + 1;
+    k = n - b + 1;
+
+    power[0] = 1;
+    for (int i = 1; i <= b; i++) 
+    {
+        p = p * 31;
+        power[i] = power[i - 1] * 31;
+    }
+
+    for (int i = 1; i <= n; i++) 
+    {
+        H[i] = H[i - 1] * 31 + s[i];
+        if (i >= b) 
+        {
+            ull cur = H[i] - H[i - b] * power[b];
+            if (colors.count(cur) == 0) 
+            {
+                colors[cur] = colors.size();
+            }
+        }
+    }
+
+    for (int i = 1; i <= k; i++)
+    {
+        ull cur = H[i + b - 1] - H[i - 1] * power[b];
+        cout << colors[cur] << " ";
+    }
+    cout << endl;
+
+    return 0;
+}

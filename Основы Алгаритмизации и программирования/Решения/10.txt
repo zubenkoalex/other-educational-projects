@@ -1,0 +1,580 @@
+1
+#include <iostream>
+#include <fstream>
+#include <iomanip>
+
+void printTime(int h, int m, int s) {
+    std::ofstream fout("output.txt", std::ios::app);
+    fout << std::setfill('0') << std::setw(2) << h << ":" << std::setw(2) << m << ":" << std::setw(2) << s << std::endl;
+    fout.close();
+}
+
+int main() {
+    std::ifstream fin("input.txt");
+    int N, h, m, s;
+    fin >> N;
+
+    for (int i = 0; i < N; i++) {
+        fin >> h >> m >> s;
+        printTime(h, m, s);
+    }
+
+    fin.close();
+    return 0;
+}
+2
+
+#define _CRT_SECURE_NO_WARNINGS
+#include <iostream>
+#include <cstring>
+#include <cstdio>
+using namespace std;
+
+int ReadTime(char* iStr, int* oHours, int* oMinutes, int* oSeconds)
+{
+    int h = 0, m = 0, s = 0;
+    int res = sscanf(iStr, "%d:%d:%d", &h, &m, &s);
+    if (res == 3)
+    {
+        if (h >= 0 && h <= 23 && m >= 0 && m <= 59 && s >= 0 && s <= 59)
+        {
+            if (oHours != nullptr)
+                *oHours = h;
+            if (oMinutes != nullptr)
+                *oMinutes = m;
+            if (oSeconds != nullptr)
+                *oSeconds = s;
+
+            return 1;
+        }
+        else
+        {
+            if (oHours != nullptr)
+                *oHours = -1;
+            if (oMinutes != nullptr)
+                *oMinutes = -1;
+            if (oSeconds != nullptr)
+                *oSeconds = -1;
+
+            return 0;
+        }
+    }
+    else if (res == 2)
+    {
+        if (h >= 0 && h <= 23 && m >= 0 && m <= 59)
+        {
+            if (oHours != nullptr)
+                *oHours = h;
+            if (oMinutes != nullptr)
+                *oMinutes = m;
+            if (oSeconds != nullptr)
+                *oSeconds = 0;
+
+            return 1;
+        }
+        else
+        {
+            if (oHours != nullptr)
+                *oHours = -1;
+            if (oMinutes != nullptr)
+                *oMinutes = -1;
+            if (oSeconds != nullptr)
+                *oSeconds = -1;
+
+            return 0;
+        }
+    }
+    else
+    {
+        if (oHours != nullptr)
+            *oHours = -1;
+        if (oMinutes != nullptr)
+            *oMinutes = -1;
+        if (oSeconds != nullptr)
+            *oSeconds = -1;
+
+        return 0;
+    }
+}
+
+int main()
+{
+    char str[15];
+    cin >> str;
+    int h = 0, m = 0, s = 0;
+    int res = ReadTime(str, &h, &m, &s);
+
+    cout << res << " " << h << " " << m << " " << s << endl;
+
+    m = s = 0;
+    res = ReadTime(str, &h, &m, nullptr);
+
+    cout << res << " " << h << " " << m << endl;
+
+    m = s = 0;
+    res = ReadTime(str, &h, nullptr, nullptr);
+
+    cout << res << " " << h << endl;
+
+    return 0;
+}
+3
+#include <iostream>
+#include <cmath>
+
+using namespace std;
+
+typedef struct DateTime_s {
+    int year, month, day;
+    int hours, minutes, seconds;
+} DateTime;
+
+bool operator<(const DateTime &a, const DateTime &b) {
+    if (a.year != b.year) {
+        return a.year < b.year;
+    }
+    if (a.month != b.month) {
+        return a.month < b.month;
+    }
+    if (a.day != b.day) {
+        return a.day < b.day;
+    }
+    if (a.hours != b.hours) {
+        return a.hours < b.hours;
+    }
+    if (a.minutes != b.minutes) {
+        return a.minutes < b.minutes;
+    }
+    return a.seconds < b.seconds;
+}
+
+DateTime min(const DateTime *arr, int cnt) {
+    DateTime res = arr[0];
+    for (int i = 1; i < cnt; i++) {
+        if (arr[i] < res) {
+            res = arr[i];
+        }
+    }
+    return res;
+}
+
+int main() {
+    int n;
+    cin >> n;
+    DateTime *arr = new DateTime[n];
+    for (int i = 0; i < n; i++) {
+        cin >> arr[i].year >> arr[i].month >> arr[i].day
+            >> arr[i].hours >> arr[i].minutes >> arr[i].seconds;
+    }
+    DateTime result = min(arr, n);
+    cout << result.year << " " << result.month << " " << result.day << " " << result.hours << " " << result.minutes << " " << result.seconds << endl;
+    delete[] arr;
+    return 0;
+}
+4
+#include <stdio.h>
+#include <malloc.h>
+#include <string.h>
+
+FILE* INPUT, * OUTPUT;
+
+typedef struct Label_s 
+{
+    char name[16];
+    int age;
+} Label;
+
+typedef struct NameStats_s 
+{
+    int cntTotal;
+    int cntLong;
+} NameStats;
+
+typedef struct AgeStats_s 
+{
+    int cntTotal;
+    int cntAdults;
+    int cntKids;
+} AgeStats;
+
+void calcStats(const Label* arr, int cnt, NameStats* oNames, AgeStats* oAges) 
+{
+
+    oNames->cntTotal = cnt;
+
+    int longNames = 0;
+    for (int i = 0; i < cnt; ++i) 
+    {
+        if (strlen(arr[i].name) > 10) longNames++;
+    }
+    oNames->cntLong = longNames;
+
+    oAges->cntTotal = cnt;
+    int adults = 0, kids = 0;
+    for (int i = 0; i < cnt; ++i) 
+    {
+        if (arr[i].age > 17) adults++;
+        if (arr[i].age < 14) kids++;
+    }
+    oAges->cntAdults = adults;
+    oAges->cntKids = kids;
+};
+
+int main()
+{
+    INPUT = fopen("input.txt", "r");
+    OUTPUT = fopen("output.txt", "w");
+
+    int n;
+    fscanf(INPUT, "%d", &n);
+
+    Label* array = (Label*)malloc(sizeof(Label) * n);
+
+
+    for (int i = 0; i < n; ++i) 
+    {
+        fscanf(INPUT, "%s %d let", &array[i].name, &array[i].age);
+    }
+
+    NameStats nameStats;
+    AgeStats ageStats;
+    calcStats(array, n, &nameStats, &ageStats);
+
+
+    fprintf(OUTPUT,
+        "names: total = %d\n"
+        "names: long = %d\n"
+        "ages: total = %d\n"
+        "ages: adult = %d\n"
+        "ages: kid = %d",
+        nameStats.cntTotal, nameStats.cntLong,
+        ageStats.cntTotal, ageStats.cntAdults, ageStats.cntKids
+    );
+
+    fclose(INPUT);
+    fclose(OUTPUT);
+    return 0;
+}
+5
+#define _CRT_SECURE_NO_WARNINGS
+#include <stdio.h>
+#include <string.h>
+
+typedef struct Bukvs {
+    int oLower;
+    int oUpper;
+    int oDigits;
+} Bukvs;
+
+void calcLetters(const char* str, Bukvs* b) {
+    int lower = 0, upper = 0, digits = 0;
+    for (; *str; ++str) {
+        if ('0' <= *str && *str <= '9') {
+            digits++;
+        }
+        else if ('A' <= *str && *str <= 'Z') {
+            upper++;
+        }
+        else if ('a' <= *str && *str <= 'z') {
+            lower++;
+        }
+    }
+    b->oLower = lower;
+    b->oUpper = upper;
+    b->oDigits = digits;
+}
+
+int main() {
+    FILE* INPUT = fopen("input.txt", "r");
+    FILE* OUTPUT = fopen("output.txt", "w");
+
+    if (!INPUT) {
+        fclose(INPUT);
+        fclose(OUTPUT);
+        return 0;
+    }
+
+    char str[1000];
+    Bukvs b;
+    int lineNumber = 0;
+
+    while (fgets(str, sizeof(str), INPUT)) {
+        calcLetters(str, &b);
+        fprintf(OUTPUT, "Line %d has %d chars: %d are letters (%d lower, %d upper), %d are digits.\n",
+            ++lineNumber, (int)strlen(str) - 1, b.oLower + b.oUpper, b.oLower, b.oUpper, b.oDigits);
+    }
+
+    fclose(INPUT);
+    fclose(OUTPUT);
+    return 0;
+}
+6
+#include <iostream>
+#include <cstring>
+
+using namespace std;
+
+void reverse(char* start, int len) 
+{
+    int i = 0;
+    int j = len - 1;
+
+    while (i < j) 
+    {
+        swap(start[i++], start[j--]);
+    }
+}
+
+int main() 
+{
+    int n;
+    cin >> n;
+
+    while (n--)
+    {
+        char str[100];
+        cin >> str;
+        int len = strlen(str);
+
+        reverse(str, len);
+        cout << str << endl;
+    }
+
+    return 0;
+}
+7
+#include <iostream>  
+#include <cstring> 
+#include <fstream> 
+#include <string> 
+
+using namespace std;
+
+typedef struct Token_s
+{
+    int num;
+    char** arr;
+
+} Tokens;
+void tokenSplit(Tokens* tokens, const char* str, const char* delims)
+{
+    if (tokens->arr == NULL)
+    {
+        int c = 0;
+        char* tempStr = new char[strlen(str) + 1];
+        strcpy(tempStr, str);
+        char* token = strtok(tempStr, delims);
+        while (token != NULL)
+        {
+            c++;
+            token = strtok(NULL, delims);
+        }
+        delete[] tempStr;
+        tokens->num = c;
+    }
+    else
+    {
+        char* tepStr = new char[strlen(str) + 1];
+        strcpy(tepStr, str);
+        char* token = strtok(tepStr, delims);
+        int j = 0;
+        while (token != NULL)
+        {
+            tokens->arr[j] = new char[strlen(token) + 1];
+            strcpy(tokens->arr[j], token);
+            token = strtok(NULL, delims);
+            j++;
+        }
+        delete[] tepStr;
+    }
+}
+void tokensFree(Tokens* tokens)
+{
+    if (tokens->arr != NULL)
+    {
+        for (int i = 0; i < tokens->num; i++)
+            delete[] tokens->arr[i];
+        delete[] tokens->arr;
+    }
+}
+
+int main()
+{
+    ifstream input("input.txt");
+    ofstream output("output.txt");
+    string line;
+    getline(input, line);
+    const char* delims = ".,:;";
+
+    Tokens tokens;
+    tokens.arr = NULL;
+    tokens.num = 0;
+
+    tokenSplit(&tokens, line.c_str(), delims);
+
+    tokens.arr = new char* [tokens.num];
+
+    tokenSplit(&tokens, line.c_str(), delims);
+    output << tokens.num << "\n";
+
+    for (int i = 0; i < tokens.num; i++)
+        output << tokens.arr[i] << "\n";
+    tokensFree(&tokens);
+    input.close();
+    output.close();
+    return 0;
+}
+
+8
+#include <iostream>
+#include <cstring>
+using namespace std;
+
+typedef struct Str_s
+{
+    string s;
+} Str;
+
+char* res;
+
+char* concat(char* pref, char* suff)
+{
+    int i;
+    for (i = 0; suff[i] != '\0'; res++, i++)
+        *res = suff[i];
+    return res;
+}
+int main()
+{
+    int size = 1000001;
+    int n;
+    cin >> n;
+    char* result = new char[size] {'\0'};
+    res = result;
+    for (int i = 0; i < n; i++)
+    {
+        Str str;
+        cin >> str.s;
+        int len_str = str.s.length();
+
+        char* str1 = new char[len_str + 1] {'\0'};
+
+        for (int j = 0; j < len_str; j++)
+        {
+            str1[j] = str.s[j];
+        }
+        res = concat(result, str1);
+    }
+    cout << result;
+    return 0;
+}
+
+9
+#include <iostream>
+#include <string>
+#include <stdio.h>
+#include <stdlib.h>
+
+using namespace std;
+
+typedef struct Str_s
+{
+    int num;
+    char* str;
+} Str;
+
+int main()
+{
+    int n;
+
+    cin >> n;
+
+    string t;
+
+    Str* a = (Str*)malloc(n * sizeof(Str));
+    char** allStrings = new char* [n] {0};
+    int strInd = 0;
+    char* stroka;
+
+    for (int i = 0; i < n; i++)
+    {
+
+        int operCode;
+        cin >> operCode;
+        int operArg;
+        cin >> operArg;
+        if (operCode == 0 || operCode == 3)
+        {
+            cin >> t;
+        }
+
+
+        if (operCode == 0)
+        {
+            a->str = new char[operArg + 1] { '\0' };
+            int sl = t.length();
+            for (int b = 0; b < sl; b++)
+            {
+                a->str[b] = t[b];
+            }
+            allStrings[strInd] = a->str;
+            strInd++;
+        }
+
+        if (operCode == 1)
+        {
+            delete[](allStrings[operArg]);
+            allStrings[operArg] = 0;
+        }
+
+        if (operCode == 2)
+        {
+            cout << allStrings[operArg] << endl;
+        }
+
+        if (operCode == 3)
+        {
+            int slt = strlen(allStrings[operArg]);
+            int count = 0;
+            for (int b = 0; b < slt; b++)
+            {
+                if (allStrings[operArg][b] == t[0])
+                    count++;
+            }
+            cout << count << endl;
+        }
+    }
+
+}
+
+10
+#define _CRT_SECURE_NO_WARNINGS
+#include <iostream>
+#include <stdio.h>
+using namespace std;
+
+typedef struct XOR_s
+    {
+    int p;
+    int q;
+    unsigned long long m;
+    } XOR;
+
+int main()
+{
+    int p, q;
+    unsigned long long m;
+    
+    int n;
+    cin >> n;
+    while (n--)
+    {
+
+        scanf("%d/%d xor %llx", &p, &q, &m);
+        XOR_s x{ p,q,m };
+        double x1 = (double)x.p / x.q;
+        unsigned long long* x_bits = (unsigned long long*) & x1;
+        *x_bits ^= m;
+        printf("%0.15g\n", x1);
+    }
+}
